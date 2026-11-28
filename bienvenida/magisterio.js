@@ -203,6 +203,8 @@ const temarios = {
   quimica: ["ciencias", "Átomo y periodicidad", "Enlace y propiedades", "Ecuaciones y estequiometría"],
   lenguaje: ["humanidades", "Comprensión inferencial y crítica", "Argumentación", "Escritura como proceso"],
   ingles: ["humanidades", "Enfoque comunicativo", "Estrategias de lectura", "Escucha e inteligibilidad"],
+  ciencias: ["ciencias", "Indagación y análisis de evidencias", "Células, herencia y ecosistemas", "Materia, energía y ambiente"],
+  tecnologia: ["ciencias", "Uso seguro y crítico de la tecnología", "Diseño y prueba de prototipos", "Pensamiento computacional y programación"],
   sociales: ["humanidades", "Tiempo histórico y fuentes", "Territorio y cartografía", "Estado y participación"],
   artistica_escenicas: ["artes", "Acción dramática", "Cuerpo y espacio", "Voz y escucha"],
 };
@@ -528,6 +530,18 @@ function prepararSelectorDeRutas() {
       ["Evaluación y acceso", "Elige evidencias de comprensión y ajusta el canal para que todos puedan mostrar lo aprendido."],
       ["Comunicación intercultural", "Compara testimonios en inglés y atribuye cada relato a quien lo compartió."],
       ["Producción y retroalimentación", "Diseña un intercambio entre dos grupos y usa sus respuestas para ajustar la próxima práctica."],
+    ] }],
+    ["ciencias", { alcance: orientativa, etapas: [
+      ["Indagación y fotosíntesis", "Formula una pregunta sobre la fotosíntesis y decide qué medir para responderla."],
+      ["Herencia y ecosistemas", "Usa un modelo para explicar cómo se hereda un rasgo y un diagrama para seguir el flujo de energía en un ecosistema."],
+      ["Materia y energía", "Explica una disolución con el modelo de partículas y sigue las transformaciones de energía en el rebote de una pelota."],
+      ["Ambiente y evaluación formativa", "Formula una pregunta para el proyecto ambiental escolar. Usa las explicaciones del grupo para decidir qué reforzar."],
+    ] }],
+    ["tecnologia", { alcance: orientativa, etapas: [
+      ["Sistemas y seguridad digital", "Distingue artefactos, procesos y sistemas en el colegio. Decide cómo proteger los datos del grupo."],
+      ["Diseño e impacto ambiental", "Prueba un prototipo y compara el impacto de los materiales desde su origen hasta su disposición final."],
+      ["Algoritmos y proyectos de aula", "Descompón un problema en pasos y planea cómo probar tu algoritmo con los recursos del colegio."],
+      ["Evaluación de procesos y productos", "Revisa la bitácora y el prototipo del grupo. Usa una rúbrica para proponer una mejora."],
     ] }],
   ]);
 
