@@ -1,31 +1,152 @@
 {
   "formato": 1,
-  "fuente": "81299359eaeed25345249d3511e544a1557067e6",
-  "fuenteArbol": "4bc8a97daf4d0d3a05580020a56ce9a9d20efff1",
-  "manifiestoSha256": "bf9270f375834347f9ba18348e510859bba24a73e55ceeff15b0a1d196f34f30",
-  "ejecucion": "https://app.circleci.com/workflow-run/4f72b1ae-9717-4ac4-ac06-fe62b9a9246c",
-  "publicoAnterior": "e8f3827b4733e5950f50d3847a625887f73c355b",
-  "conservados": [],
+  "fuente": "9bb8a18bbb94ad937b8372fc3c8393542aaf7fd9",
+  "fuenteArbol": "30d2c57c5ce9fc54fae1b632dfc5a24cf191e37a",
+  "manifiestoSha256": "19c75d63681e9607fe7673bc5a51d2636949aeef77a7e80896c1f3df5377ace7",
+  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/46934359514",
+  "publicoAnterior": "3c88c19a7a78b251b30ed8f11a26ee5ffbc8e2b2",
+  "conservados": [
+    {
+      "ruta": "assets/Acceso-BFi7eXyv.js",
+      "sha256": "9d57d4d442529cfa56e656571a05fae15f27bd963e5c55fdb09ab7a332e56da8",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/app-BEdPQkT9.css",
+      "sha256": "33cd93810924ec81ca5dd3f7451ad9631482425c4d5fed95c6b962bd953e593b",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/app-BUvwXB3S.js",
+      "sha256": "69a9d777c0b8a7870d84931492cb00599b6aae577242220a467c0ba700dd251d",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Buscador-t4mbq6ut.js",
+      "sha256": "05d9fb172f1a1ee9e507b6eddf370ec2f3c6f385eb02a6c4be05fae07eb54b68",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Candado-C78A6Rab.js",
+      "sha256": "e0ec572fa8f693418cd526d0e13e080d2500391d8579f7be5ad0d864d35b3e9a",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Concurso-CxVrWWYI.js",
+      "sha256": "797abb9a0e21a1e874d1021423663e1dc268735b5bda0743e0ed611f431c6fdc",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Consulta-CUrbxhov.js",
+      "sha256": "0aefaee3e318b40e553da87b4e27414014c2b4dfb3d66618eac30469749d7bf2",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Errores-DNbbLS6n.js",
+      "sha256": "22fac7c96b5d2bbd42061f266dc8f1d1be25b45fe5588189ade80f71754c35b7",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/EstadoCobertura-CS4eQmH6.js",
+      "sha256": "029612297f03f9ba50baa47525a6755a0490292e6a81ee352940950aca4a8fdf",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/fuentes-DFFplO7I.js",
+      "sha256": "1b1282614c3de799396289048d2afd498350be01924cf9a642b262a798d69540",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/HistorialSimulacros-DqT4-rGF.js",
+      "sha256": "7e4857911ef529f19a4be09aae844e4cc9af7a8b93bf7668ac898d4a9371cb2d",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/jsxRuntime-F2inT6xP.js",
+      "sha256": "227a92a72f8db968c050a41a7e08c0f0eff96a623170fe74749025fe4b9432ea",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Legal-BL4xLmQj.js",
+      "sha256": "27be74d2f62c87b7609a5fa1abca63eeb7a73190035586641b98fe1dd6ce183b",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/ModuloVista-Cn8ADjB7.js",
+      "sha256": "0a67680b19dca8b53836caad07fc21f1aa9fd93d926fe095773132fbba8b8fce",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/NormasCasos-B2LzvGGZ.js",
+      "sha256": "ddc27a0373033a2d45b6719812349b86c2edbb60b847450d2565745eac8d8d88",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/normograma-lP1hQeaf.js",
+      "sha256": "6e9733ce24dbdbe995c861fbf361ed61c97788f178a4bac718c79c4a8a95896c",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Perfil-CiA6TNk0.js",
+      "sha256": "c092099b058206be959f0a9e9d214c700c4f7fa724991e0bd9846479b12e870d",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Practica-DL0dG_88.js",
+      "sha256": "403b3b5d0d472e4b081ee721766bb71e3448e77a58e4549ca639136b6f9bfcac",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Premium-Em3zIBsI.js",
+      "sha256": "727d20d7a20d45b6f709d68158eaeb256fff52c9eb78f539181da052c3c07ade",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Progreso-D3UwhROH.js",
+      "sha256": "b9a6d439b9a01e2381d905300945226f69278eab50e5a3cfd2a120290e827bdc",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/ReportarError-BqYAXa42.js",
+      "sha256": "717291a9149fcfd78061808b9be8c4ad0134fe8526460cd3efe61d1a0bbaa1ef",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/SoporteStoa-DTrRQiv3.js",
+      "sha256": "99f3266e4aa7e2366e0da1e37fbef18ef7087224d314e2814d97eaae632b64e5",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Tarjetas-qjniw84f.js",
+      "sha256": "f92970bbd6c87f0e43c29d12e3be33380e2c2fdb5805d418898af5955a74ad01",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    },
+    {
+      "ruta": "assets/Temario-DfmzEfDf.js",
+      "sha256": "768f502556e9efe2df94354ed83fed4fe3e9a65f44f6ceef02646d46b6eeb372",
+      "commit": "e8f3827b4733e5950f50d3847a625887f73c355b"
+    }
+  ],
   "automatizacion_conservada": [
     {
       "ruta": ".github/scripts/mantener_activo.mjs",
       "sha256": "db68519ad72e8938405939f9f7cf7a6ea5314dd741912762f9814211f1b90361",
-      "modo": 420
+      "modo": 384
     },
     {
       "ruta": ".github/scripts/vigilancia_publica.mjs",
       "sha256": "76ee19f364eafb757c1d37e593badcb03dc0590e692d3e5e913bcbe9a6540a95",
-      "modo": 420
+      "modo": 384
     },
     {
       "ruta": ".github/workflows/mantener-activo.yml",
       "sha256": "51e018d5cc4341ba27427706c15ff3ff61c1fd19a7d2c6b04d032bd67d4e2662",
-      "modo": 420
+      "modo": 384
     },
     {
       "ruta": ".github/workflows/vigilancia.yml",
       "sha256": "e8d32b3a78bcbdb7c38ab1dc323a8d47ec5eec4974f486dbfdcb7c8cae38e99e",
-      "modo": 420
+      "modo": 384
     }
   ]
 }

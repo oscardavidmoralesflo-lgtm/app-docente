@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "capturado": "2026-11-28T20:12:03.910Z",
+  "capturado": "2026-12-02T18:31:17.893Z",
   "ofertas": [
     {
       "clave": "filosofia",
@@ -25,7 +25,7 @@
       "nombre": "Ciencias sociales",
       "contexto": "no_rural",
       "lecciones_propias": 28,
-      "preguntas_propias": 321,
+      "preguntas_propias": 324,
       "lecciones_comunes": 38,
       "preguntas_comunes": 492
     },
@@ -78,7 +78,7 @@
       "clave": "primaria",
       "nombre": "Primaria",
       "contexto": "no_rural",
-      "lecciones_propias": 25,
+      "lecciones_propias": 27,
       "preguntas_propias": 312,
       "lecciones_comunes": 38,
       "preguntas_comunes": 492
@@ -87,7 +87,7 @@
       "clave": "fisica",
       "nombre": "Física",
       "contexto": "no_rural",
-      "lecciones_propias": 25,
+      "lecciones_propias": 27,
       "preguntas_propias": 339,
       "lecciones_comunes": 38,
       "preguntas_comunes": 492
@@ -96,7 +96,7 @@
       "clave": "quimica",
       "nombre": "Química",
       "contexto": "no_rural",
-      "lecciones_propias": 25,
+      "lecciones_propias": 27,
       "preguntas_propias": 327,
       "lecciones_comunes": 38,
       "preguntas_comunes": 492
