@@ -99,7 +99,7 @@ function prepararDemo() {
     if (movimiento.matches || typeof elemento.animate !== "function") return;
     animacionMuestra = elemento.animate(
       [{ transform: `translateY(${distancia}px)`, opacity: .88 }, { transform: "translateY(0)", opacity: 1 }],
-      { duration: duracion, easing: "cubic-bezier(.2,.75,.25,1)" },
+      { duration: duracion, easing: "cubic-bezier(0.22, 1, 0.36, 1)" },
     );
   }
   movimiento.addEventListener("change", () => { if (movimiento.matches) animacionMuestra?.cancel(); });
@@ -210,8 +210,6 @@ const temarios = {
 };
 
 const selector = document.getElementById("selector-perfil");
-const buscarPerfil = document.getElementById("buscar-perfil");
-const estadoBusqueda = document.getElementById("buscar-perfil-estado");
 const perfiles = new Map(Array.from(selector?.options ?? [], opcion => [opcion.value, {
   nombre: opcion.label.trim(), opcion,
 }]));
@@ -271,35 +269,6 @@ function mostrarPerfil() {
   conteosIds.forEach((id, i) => {
     document.getElementById(id).textContent = referencia ? formatoNumero.format(oferta[camposConteo[i]]) : "";
   });
-}
-
-function normalizarBusqueda(texto) {
-  return texto.trim().toLocaleLowerCase("es-CO").normalize("NFD").replace(/\p{M}/gu, "");
-}
-
-function filtrarPerfiles() {
-  if (!buscarPerfil) return;
-  const consulta = normalizarBusqueda(buscarPerfil.value);
-  const seleccion = selector.value;
-  const opciones = [];
-  let coincidencias = 0;
-  for (const [clave, { nombre, opcion }] of perfiles) {
-    const coincide = normalizarBusqueda(nombre).includes(consulta);
-    if (coincide) coincidencias++;
-    if (coincide || clave === seleccion) opciones.push(opcion);
-  }
-  if (opciones.length !== selector.options.length || opciones.some((opcion, indice) => opcion !== selector.options[indice])) {
-    selector.replaceChildren(...opciones);
-    selector.value = seleccion;
-  }
-  if (estadoBusqueda) {
-    let mensaje = "";
-    if (consulta) {
-      if (coincidencias === 0) mensaje = "Ningún perfil coincide con la búsqueda.";
-      else mensaje = coincidencias === 1 ? "1 perfil coincide con la búsqueda." : `${coincidencias} perfiles coinciden con la búsqueda.`;
-    }
-    if (estadoBusqueda.textContent !== mensaje) estadoBusqueda.textContent = mensaje;
-  }
 }
 
 function validarFilas(filas, sonOfertas) {
@@ -371,7 +340,6 @@ async function cargarPerfiles() {
 
   ofertas = new Map([...referencias].filter(([clave]) => perfiles.has(clave)));
   capturado = fecha;
-  filtrarPerfiles();
   mostrarPerfil();
   setTimeout(mostrarPerfil, Math.max(0, fecha + vigenciaCatalogo - Date.now() + 1));
 }
@@ -379,19 +347,11 @@ async function cargarPerfiles() {
 if (selector) {
   selector.addEventListener("input", mostrarPerfil);
   selector.addEventListener("change", () => {
-    filtrarPerfiles();
     mostrarPerfil();
     if (perfiles.has(selector.value)) emitirEvento("profile_selected", { profile_id: selector.value });
   });
   window.addEventListener("pageshow", mostrarPerfil);
   document.addEventListener("visibilitychange", mostrarPerfil);
-  if (buscarPerfil) {
-    buscarPerfil.addEventListener("input", filtrarPerfiles);
-    buscarPerfil.hidden = false;
-    const etiquetaBusqueda = document.getElementById("buscar-perfil-etiqueta");
-    if (etiquetaBusqueda) etiquetaBusqueda.hidden = false;
-    if (buscarPerfil.value) filtrarPerfiles();
-  }
   if (selector.value !== claveInicial) mostrarPerfil();
   selector.disabled = false;
   void cargarPerfiles();
@@ -462,10 +422,11 @@ prepararInstalacion();
 
 function prepararSelectorDeRutas() {
   const selectorRutas = document.querySelector(".selector-rutas");
+  const select = document.getElementById("selector-ruta-materia");
   const ficha = document.getElementById("ruta-ocho-ficha");
-  if (!selectorRutas || !ficha) return;
+  if (!select || !ficha) return;
 
-  const botones = [...selectorRutas.querySelectorAll("button[data-ruta-materia]")];
+  const opciones = new Map(Array.from(select.options, opcion => [opcion.value, opcion.textContent.trim()]));
   const titulo = document.getElementById("ruta-ocho-materia");
   const alcance = document.getElementById("ruta-ocho-alcance");
   const anuncio = document.getElementById("ruta-ocho-estado");
@@ -545,29 +506,35 @@ function prepararSelectorDeRutas() {
     ] }],
   ]);
 
+  let materiaActiva = Array.from(select.options).find(opcion => opcion.defaultSelected)?.value ?? select.options[0]?.value;
   let transicion;
-  for (const boton of botones) {
-    boton.addEventListener("click", () => {
-      const ruta = rutas.get(boton.dataset.rutaMateria);
-      if (!ruta || boton.getAttribute("aria-pressed") === "true") return;
-      for (const opcion of botones) opcion.setAttribute("aria-pressed", String(opcion === boton));
-      titulo.textContent = boton.textContent.trim();
-      alcance.textContent = ruta.alcance;
-      etapas.forEach(({titulo, actividad}, indice) => {
-        [titulo.textContent, actividad.textContent] = ruta.etapas[indice];
-      });
-      anuncio.textContent = `Ruta de ${titulo.textContent}. ${ruta.alcance}`;
-      transicion?.cancel();
-      if (!movimiento.matches && ficha.animate) {
-        transicion = ficha.animate([{ opacity: .82, transform: "translateY(4px)" }, { opacity: 1, transform: "none" }], {
-          duration: 230,
-          easing: "cubic-bezier(.2,.75,.25,1)",
-        });
-      }
+  function mostrarRuta(clave, { animar = true } = {}) {
+    const ruta = rutas.get(clave);
+    const nombre = opciones.get(clave);
+    if (!ruta || !nombre || clave === materiaActiva) return;
+    materiaActiva = clave;
+    titulo.textContent = nombre;
+    alcance.textContent = ruta.alcance;
+    etapas.forEach(({ titulo: tituloEtapa, actividad }, indice) => {
+      [tituloEtapa.textContent, actividad.textContent] = ruta.etapas[indice];
     });
+    if (anuncio) anuncio.textContent = `Ruta de ${nombre}. ${ruta.alcance}`;
+    transicion?.cancel();
+    if (animar && !movimiento.matches && typeof ficha.animate === "function") {
+      transicion = ficha.animate([{ opacity: .86, transform: "translateY(4px)" }, { opacity: 1, transform: "none" }], {
+        duration: 240,
+        easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+      });
+    }
   }
+
+  select.addEventListener("input", () => mostrarRuta(select.value));
+  select.addEventListener("change", () => mostrarRuta(select.value));
+  window.addEventListener("pageshow", () => mostrarRuta(select.value, { animar: false }));
   movimiento.addEventListener("change", () => { if (movimiento.matches) transicion?.cancel(); });
-  selectorRutas.hidden = false;
+  if (select.value !== materiaActiva) mostrarRuta(select.value, { animar: false });
+  select.disabled = false;
+  if (selectorRutas) selectorRutas.hidden = false;
 }
 
 prepararSelectorDeRutas();
@@ -669,8 +636,8 @@ let actualizacionMovil = null;
 let altoAccesoMovil = 0;
 let desplazamientoSoporte = 0;
 
-function situarSoporte(bordeCabecera, enfocado) {
-  if (!soporteWhatsApp) return;
+function calcularDesplazamientoSoporte(bordeCabecera, enfocado) {
+  if (!soporteWhatsApp) return null;
   const caja = soporteWhatsApp.getBoundingClientRect();
   const arribaInicial = caja.top + desplazamientoSoporte;
   const margen = 8;
@@ -685,11 +652,7 @@ function situarSoporte(bordeCabecera, enfocado) {
       arriba = zona.top - caja.height - margen;
     }
   }
-  const desplazamiento = Math.max(0, arribaInicial - Math.max(bordeCabecera + margen, arriba));
-  if (desplazamiento !== desplazamientoSoporte) {
-    soporteWhatsApp.style.setProperty("--desplazamiento-soporte", `${desplazamiento}px`);
-    desplazamientoSoporte = desplazamiento;
-  }
+  return Math.max(0, arribaInicial - Math.max(bordeCabecera + margen, arriba));
 }
 
 function actualizarControlesMoviles() {
@@ -708,7 +671,8 @@ function actualizarControlesMoviles() {
     && limitesFoco.bottom > window.innerHeight - altoAccesoMovil;
   const ocultar = !zonaPermitida || tapaFoco;
   const reserva = ocultar ? 0 : altoAccesoMovil;
-  // Leer toda la geometría antes de cambiar estilos evita recalcular el layout en el mismo cuadro.
+  // Leer toda la geometría (incluido el soporte flotante) antes de escribir estilos evita un reflow forzado.
+  const nuevoDesplazamiento = accesoMovil ? calcularDesplazamientoSoporte(bordeCabecera, enfocado === document.body ? null : enfocado) : null;
   if (raiz.style.getPropertyValue("--alto-cabecera-landing") !== `${bordeCabecera}px`) {
     raiz.style.setProperty("--alto-cabecera-landing", `${bordeCabecera}px`);
   }
@@ -716,16 +680,20 @@ function actualizarControlesMoviles() {
   if (raiz.style.getPropertyValue("--alto-acceso-movil") !== `${reserva}px`) {
     raiz.style.setProperty("--alto-acceso-movil", `${reserva}px`);
   }
-  if (accesoMovil.hidden !== ocultar) {
+  const cambioVisibilidad = accesoMovil.hidden !== ocultar;
+  if (cambioVisibilidad) {
     accesoMovil.hidden = ocultar;
-    if (!ocultar) programarControlesMoviles();
+    programarControlesMoviles();
   }
   if (accesoMovil.dataset.oculto !== String(ocultar)) {
     accesoMovil.dataset.oculto = String(ocultar);
     if (ocultar) accesoMovil.setAttribute("aria-hidden", "true");
     else accesoMovil.removeAttribute("aria-hidden");
   }
-  situarSoporte(bordeCabecera, enfocado === document.body ? null : enfocado);
+  if (nuevoDesplazamiento !== null && nuevoDesplazamiento !== desplazamientoSoporte) {
+    soporteWhatsApp.style.setProperty("--desplazamiento-soporte", `${nuevoDesplazamiento}px`);
+    desplazamientoSoporte = nuevoDesplazamiento;
+  }
 }
 
 function programarControlesMoviles() {
