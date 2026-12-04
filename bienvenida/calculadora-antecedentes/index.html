@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#172846">
-  <meta name="description" content="Calcula de forma orientativa tu puntaje de Valoración de Antecedentes (formación, experiencia docente, Saber Pro e idioma) para el Concurso Docente CNSC.">
+  <meta name="description" content="Calcula tu puntaje orientativo de Valoración de Antecedentes para docente de aula con la tabla del Anexo Técnico CNSC 2026: títulos, Saber Pro, segunda lengua, cursos y experiencia.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
   <meta property="og:title" content="Calculadora de Antecedentes Concurso Docente Colombia · Magisterio Stoa">
-  <meta property="og:description" content="Calcula de forma orientativa tu puntaje de Valoración de Antecedentes (formación, experiencia docente, Saber Pro e idioma) para el Concurso Docente CNSC.">
+  <meta property="og:description" content="Calcula tu puntaje orientativo de Valoración de Antecedentes para docente de aula con la tabla del Anexo Técnico CNSC 2026: títulos, Saber Pro, segunda lengua, cursos y experiencia.">
   <meta property="og:url" content="https://magisteriostoa.lat/bienvenida/calculadora-antecedentes/">
   <meta property="og:image" content="https://magisteriostoa.lat/bienvenida/og-stoa.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -39,44 +39,89 @@
       <div class="marco">
         <p class="ceja portada-ceja">HERRAMIENTA GRATUITA · VALORACIÓN DE ANTECEDENTES</p>
         <h1 id="titulo">Calculadora orientativa de<br><em>Antecedentes Docentes</em></h1>
-        <p class="bajada">Estima en segundos cuántos puntos sumarías por posgrados, cursos de formación continua, experiencia certificada y Saber Pro. Referencia orientativa: confirma siempre las tablas vigentes en el acuerdo oficial de tu convocatoria CNSC.</p>
+        <p class="bajada">Estima tus puntos con la tabla de Valoración de Antecedentes del Anexo Técnico CNSC 2026 (numeral 5.1.4) para docente de aula: seis factores con topes independientes y un total máximo de 100 puntos. Es una referencia: la valoración oficial la hacen la CNSC y el operador con los soportes que cargues en SIMO.</p>
       </div>
     </section>
     <section class="laboratorio seccion" aria-labelledby="titulo-calc">
       <div class="marco laboratorio-malla">
-        <form class="cuaderno" id="calc-antecedentes-publica">
+        <form class="cuaderno" id="calc-antecedentes-publica" data-max-total="100">
           <div class="folio"><span>ESTIMACIÓN ORIENTATIVA</span><span id="calc-total-publico">0 / 100</span></div>
           <div class="cuaderno-cuerpo">
-            <h2 id="titulo-calc">Ingresa tus soportes acreditables</h2>
+            <h2 id="titulo-calc">Marca tus soportes acreditables</h2>
+            <p class="nota">Estimación con la tabla CNSC 2026. Acredita los documentos en SIMO al cierre de inscripciones. Ingresa años certificados sin traslapes y sin duplicar períodos entre criterios. La decisión oficial corresponde a la CNSC y al operador.</p>
             <p class="nota" id="calc-desglose-publico" role="status" aria-live="polite"></p>
             <div style="display:grid;gap:14px;margin-top:16px">
-              <label for="ant-posgrado"><b>Posgrado adicional en educación o área afín (máx. 45 pts con formación)</b>
-                <select id="ant-posgrado" class="selector-desplegable" style="margin-top:6px">
-                  <option value="0">Sin posgrado adicional (0 pts)</option>
-                  <option value="20">Especialización (20 pts orientativos)</option>
-                  <option value="35">Maestría (35 pts orientativos)</option>
-                  <option value="45">Doctorado (45 pts orientativos)</option>
-                </select>
-              </label>
-              <label for="ant-cursos"><b>Cursos de formación continua vigentes (1 pt c/u, máx. 5)</b>
-                <input id="ant-cursos" type="number" min="0" max="5" step="1" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(23,40,70,.2);margin-top:6px">
-              </label>
-              <label for="ant-exp-mismo"><b>Años de experiencia docente en el mismo cargo/área (4 pts/año, máx. 35 pts experiencia)</b>
-                <input id="ant-exp-mismo" type="number" min="0" max="30" step="0.1" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(23,40,70,.2);margin-top:6px">
-              </label>
-              <label for="ant-exp-otro"><b>Años de otra experiencia docente o profesional relacionada (3 pts/año)</b>
-                <input id="ant-exp-otro" type="number" min="0" max="30" step="0.1" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(23,40,70,.2);margin-top:6px">
-              </label>
-              <label for="ant-saberpro"><b>Resultados Saber Pro (orientativo, excluyente)</b>
-                <select id="ant-saberpro" class="selector-desplegable" style="margin-top:6px">
-                  <option value="0">Sin quintil superior acreditado (0 pts)</option>
-                  <option value="10">Quintil 4 (10 pts orientativos)</option>
-                  <option value="15">Quintil 5 (15 pts orientativos)</option>
-                </select>
-              </label>
-              <label style="display:flex;gap:10px;align-items:center"><input id="ant-b2" type="checkbox"> <span>Certificado oficial de idioma nivel B2 o superior (+5 pts orientativos)</span></label>
+              <fieldset style="border:1px solid rgba(23,40,70,.15);border-radius:12px;padding:14px 16px;margin:0">
+                <legend><b>Educación formal mínima</b> · máx. 5 pts</legend>
+                <p class="nota" style="margin:4px 0 10px">El título que usas como requisito mínimo del cargo (Res. 3842 de 2022).</p>
+                <div style="display:grid;gap:10px">
+                
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-min-tit" data-item="min-tit" type="checkbox" style="margin-top:4px"> <span>Tengo el título que exige mi área <b>(5 pts)</b></span></label>
+                </div>
+              </fieldset>
+              <fieldset style="border:1px solid rgba(23,40,70,.15);border-radius:12px;padding:14px 16px;margin:0">
+                <legend><b>Educación adicional en ciencias de la educación</b> · máx. 25 pts</legend>
+                <p class="nota" style="margin:4px 0 10px">Títulos de educación distintos al que usas como requisito mínimo. Son acumulables hasta el máximo.</p>
+                <div style="display:grid;gap:10px">
+                
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-edu-lic" data-item="edu-lic" type="checkbox" style="margin-top:4px"> <span>Licenciatura adicional <b>(10 pts)</b></span></label>
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-edu-esp" data-item="edu-esp" type="checkbox" style="margin-top:4px"> <span>Especialización en educación <b>(14 pts)</b></span></label>
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-edu-mae" data-item="edu-mae" type="checkbox" style="margin-top:4px"> <span>Maestría en educación <b>(18 pts)</b></span></label>
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-edu-doc" data-item="edu-doc" type="checkbox" style="margin-top:4px"> <span>Doctorado en educación <b>(25 pts)</b></span></label>
+                </div>
+              </fieldset>
+              <fieldset style="border:1px solid rgba(23,40,70,.15);border-radius:12px;padding:14px 16px;margin:0">
+                <legend><b>Educación adicional en otras áreas</b> · máx. 10 pts</legend>
+                <p class="nota" style="margin:4px 0 10px">Títulos de otras áreas del conocimiento, adicionales al requisito mínimo.</p>
+                <div style="display:grid;gap:10px">
+                
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-ot-pro" data-item="ot-pro" type="checkbox" style="margin-top:4px"> <span>Título profesional (no licenciatura) <b>(4 pts)</b></span></label>
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-ot-esp" data-item="ot-esp" type="checkbox" style="margin-top:4px"> <span>Especialización <b>(6 pts)</b></span></label>
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-ot-mae" data-item="ot-mae" type="checkbox" style="margin-top:4px"> <span>Maestría <b>(8 pts)</b></span></label>
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-ot-doc" data-item="ot-doc" type="checkbox" style="margin-top:4px"> <span>Doctorado <b>(10 pts)</b></span></label>
+                </div>
+              </fieldset>
+              <fieldset style="border:1px solid rgba(23,40,70,.15);border-radius:12px;padding:14px 16px;margin:0">
+                <legend><b>Saber Pro y segunda lengua</b> · máx. 15 pts</legend>
+                <p class="nota" style="margin:4px 0 10px">Quintiles 4 y 5 son excluyentes; los quintiles 1 a 3 no puntúan. Solo se valora una segunda lengua (mínimo B2), con certificación vigente conforme a la Resolución MEN 018035 de 2021.</p>
+                <div style="display:grid;gap:10px">
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-saberpro-ninguno" type="radio" name="ant-grupo-saberpro" checked style="margin-top:4px"> <span>Sin quintil 4 o 5 acreditado (0 pts)</span></label>
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-sp-q5" data-item="sp-q5" type="radio" name="ant-grupo-saberpro" style="margin-top:4px"> <span>Saber Pro en el quintil 5 (percentil mayor de 80) <b>(9 pts)</b></span></label>
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-sp-q4" data-item="sp-q4" type="radio" name="ant-grupo-saberpro" style="margin-top:4px"> <span>Saber Pro en el quintil 4 (percentil 61 a 80) <b>(3 pts)</b></span></label>
+                <label style="display:flex;gap:10px;align-items:flex-start;cursor:pointer"><input id="ant-sp-lengua-b2" data-item="sp-lengua-b2" type="checkbox" style="margin-top:4px"> <span>Segunda lengua: mínimo B2 con certificado válido y vigente <b>(6 pts)</b> <small>(Una sola lengua: alemán, francés, inglés, italiano, mandarín, japonés, portugués o ruso)</small></span></label>
+                </div>
+              </fieldset>
+              <fieldset style="border:1px solid rgba(23,40,70,.15);border-radius:12px;padding:14px 16px;margin:0">
+                <legend><b>Formación continua</b> · máx. 5 pts</legend>
+                <p class="nota" style="margin:4px 0 10px">Cursos de los últimos 5 años, de tema pedagógico, didáctico o de gestión educativa, de más de 100 horas o 4 créditos. Los cursos cortos no se suman.</p>
+                <div style="display:grid;gap:10px">
+                
+                <label for="ant-fc-cur"><b>Cursos que cumplen las condiciones</b> <span>(1 pt por curso, máx. 5 pts)</span> <small>(máximo 5 cursos)</small>
+                  <input id="ant-fc-cur" data-item="fc-cur" type="number" inputmode="decimal" min="0" max="5" step="1" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(23,40,70,.2);margin-top:6px">
+                </label>
+                </div>
+              </fieldset>
+              <fieldset style="border:1px solid rgba(23,40,70,.15);border-radius:12px;padding:14px 16px;margin:0">
+                <legend><b>Experiencia</b> · máx. 40 pts</legend>
+                <p class="nota" style="margin:4px 0 10px">Años certificados, proporcionales y truncados a dos decimales. Excluye la experiencia utilizada como requisito mínimo cuando corresponda. No dupliques períodos. El excedente de un criterio puede pasar al siguiente solo si cumple sus condiciones (anexo, 5.1.8).</p>
+                <div style="display:grid;gap:10px">
+                
+                <label for="ant-ex-mismo"><b>Como docente de aula en el mismo tipo de cargo</b> <span>(4 pt por año, máx. 20 pts)</span>
+                  <input id="ant-ex-mismo" data-item="ex-mismo" type="number" inputmode="decimal" min="0" max="40" step="0.01" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(23,40,70,.2);margin-top:6px">
+                </label>
+                <label for="ant-ex-otro"><b>En otro cargo docente</b> <span>(3 pt por año, máx. 15 pts)</span>
+                  <input id="ant-ex-otro" data-item="ex-otro" type="number" inputmode="decimal" min="0" max="40" step="0.01" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(23,40,70,.2);margin-top:6px">
+                </label>
+                <label for="ant-ex-proy"><b>En proyectos educativos, programas de calidad o gestión educativa</b> <span>(1 pt por año, máx. 5 pts)</span>
+                  <input id="ant-ex-proy" data-item="ex-proy" type="number" inputmode="decimal" min="0" max="40" step="0.01" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(23,40,70,.2);margin-top:6px">
+                </label>
+                </div>
+              </fieldset>
             </div>
+            <details style="margin-top:16px"><summary><b>Reglas que conviene tener presentes</b></summary><ul><li>El título habilitante se cuenta solo en el factor 1; los demás títulos deben ser adicionales.</li><li>Los topes son independientes: los excedentes de un factor no se trasladan a otro.</li><li>Registra solo cursos válidos de los últimos cinco años: más de 100 horas o 4 créditos, con la temática exigida para tu cargo.</li><li>No dupliques experiencia simultánea. Distribuye manualmente los excedentes admisibles entre criterios conforme al numeral 5.1.8.</li><li>La fecha de corte es el último día de inscripciones. Saber Pro no admite sustitución por otros exámenes.</li><li>Esta versión reemplaza la referencia de 2022. Revisa los campos al volver a calcular.</li></ul></details>
+            <p class="nota" style="margin-top:12px">Fuente: Anexo Técnico de la convocatoria CNSC 2026, numeral 5.1.4 (tabla de docente de aula), cotejada el 8 de noviembre de 2026. Orientador, coordinador, rector y director rural tienen tablas propias que encuentras dentro de Stoa.</p>
           </div>
+          <script type="application/json" id="tabla-antecedentes">{"max_total":100,"factores":[{"id":"min","nombre":"Educación formal mínima","max":5,"items":[{"id":"min-tit","puntos":5,"tipo":"marca"}]},{"id":"edu","nombre":"Educación adicional en ciencias de la educación","max":25,"items":[{"id":"edu-lic","puntos":10,"tipo":"marca"},{"id":"edu-esp","puntos":14,"tipo":"marca"},{"id":"edu-mae","puntos":18,"tipo":"marca"},{"id":"edu-doc","puntos":25,"tipo":"marca"}]},{"id":"otras","nombre":"Educación adicional en otras áreas","max":10,"items":[{"id":"ot-pro","puntos":4,"tipo":"marca"},{"id":"ot-esp","puntos":6,"tipo":"marca"},{"id":"ot-mae","puntos":8,"tipo":"marca"},{"id":"ot-doc","puntos":10,"tipo":"marca"}]},{"id":"saber","nombre":"Saber Pro y segunda lengua","max":15,"items":[{"id":"sp-q5","puntos":9,"tipo":"marca","grupo":"saberpro"},{"id":"sp-q4","puntos":3,"tipo":"marca","grupo":"saberpro"},{"id":"sp-lengua-b2","puntos":6,"tipo":"marca"}]},{"id":"cont","nombre":"Formación continua","max":5,"items":[{"id":"fc-cur","puntos":1,"tipo":"cantidad","unidad":"curso","tope":5}]},{"id":"exp","nombre":"Experiencia","max":40,"items":[{"id":"ex-mismo","puntos":4,"tipo":"cantidad","unidad":"año","tope":20},{"id":"ex-otro","puntos":3,"tipo":"cantidad","unidad":"año","tope":15},{"id":"ex-proy","puntos":1,"tipo":"cantidad","unidad":"año","tope":5}]}]}</script>
         </form>
         <div class="laboratorio-texto">
           <p class="ceja">INTEGRA LAS CUATRO ETAPAS</p>
@@ -90,6 +135,6 @@
       </div>
     </section>
   </main>
-  <footer class="pie"><div class="marco pie-malla"><div><a class="marca" href="../" aria-label="Magisterio Stoa"><svg viewBox="0 0 36 36" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M18 2 34 8v3H2V8l16-6ZM5 14h4v14H5zm7 0h4v14h-4zm8 0h4v14h-4zm7 0h4v14h-4zM2 31h32v3H2z"/></svg><span><b>Stoa</b><small>MAGISTERIO</small></span></a><p>Preparación independiente para docentes en Colombia.</p><p>Sin afiliación a la CNSC ni al Ministerio de Educación.</p></div><nav aria-label="Información"><a href="../">Inicio</a><a href="../calculadora-antecedentes/">Calculadora de antecedentes</a><a href="../requisitos-concurso-docente/">Requisitos y VRM</a><a href="https://magisteriostoa.lat/#legal/terminos">Términos de uso</a><a href="https://magisteriostoa.lat/#legal/privacidad">Datos personales</a></nav></div><div class="marco pie-firma"><span>Estudio serio y sin rodeos para el Concurso Docente.</span><a href="../">Ver todas las especialidades →</a></div></footer>
+  <footer class="pie"><div class="marco pie-malla"><div><a class="marca" href="../" aria-label="Magisterio Stoa"><svg viewBox="0 0 36 36" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M18 2 34 8v3H2V8l16-6ZM5 14h4v14H5zm7 0h4v14h-4zm8 0h4v14h-4zm7 0h4v14h-4zM2 31h32v3H2z"/></svg><span><b>Stoa</b><small>MAGISTERIO</small></span></a><p>Preparación independiente para docentes en Colombia.</p><p>Sin afiliación a la CNSC ni al Ministerio de Educación.</p><p>Responsable: Oscar David Morales, Manizales. Los pagos los procesa Wompi; antes de pagar verás el nombre del comercio que aparecerá en tu comprobante.</p></div><nav aria-label="Información"><a href="../">Inicio</a><a href="../calculadora-antecedentes/">Calculadora de antecedentes</a><a href="../requisitos-concurso-docente/">Requisitos y VRM</a><a href="https://magisteriostoa.lat/#legal/terminos">Términos de uso</a><a href="https://magisteriostoa.lat/#legal/privacidad">Datos personales</a></nav></div><div class="marco pie-firma"><span>Estudio serio y sin rodeos para el Concurso Docente.</span><a href="../">Ver todas las especialidades →</a></div></footer>
 </body>
 </html>
