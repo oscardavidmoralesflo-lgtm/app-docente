@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#172846">
+  <meta name="description" content="Calcula de forma orientativa tu puntaje de Valoración de Antecedentes (formación, experiencia docente, Saber Pro e idioma) para el Concurso Docente CNSC.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Calculadora de Antecedentes Concurso Docente Colombia · Magisterio Stoa">
+  <meta property="og:description" content="Calcula de forma orientativa tu puntaje de Valoración de Antecedentes (formación, experiencia docente, Saber Pro e idioma) para el Concurso Docente CNSC.">
+  <meta property="og:url" content="https://magisteriostoa.lat/bienvenida/calculadora-antecedentes/">
+  <meta property="og:image" content="https://magisteriostoa.lat/bienvenida/og-stoa.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://magisteriostoa.lat/bienvenida/calculadora-antecedentes/">
+  <link rel="icon" href="../../icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="stylesheet" href="../magisterio.css?v=11">
+  <script type="module" src="../herramientas-publicas.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora orientativa de Antecedentes · Magisterio Stoa","url":"https://magisteriostoa.lat/bienvenida/calculadora-antecedentes/","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":"es-CO","offers":{"@type":"Offer","price":0,"priceCurrency":"COP"}}</script>
+  <title>Calculadora de Antecedentes Concurso Docente Colombia · Magisterio Stoa</title>
+</head>
+<body>
+  <a class="salto" href="#contenido">Ir al contenido</a>
+  <header class="cabecera" id="inicio">
+    <div class="marco cabecera-interior">
+      <a class="marca" href="../" aria-label="Magisterio Stoa, volver a bienvenida">
+        <svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><path fill="currentColor" d="M18 2 34 8v3H2V8l16-6ZM5 14h4v14H5zm7 0h4v14h-4zm8 0h4v14h-4zm7 0h4v14h-4zM2 31h32v3H2z"/></svg>
+        <span><b>Stoa</b><small>MAGISTERIO</small></span>
+      </a>
+      <nav class="navegacion" aria-label="Navegación principal">
+        <a href="../#demo">Demostración</a><a href="../calculadora-antecedentes/">Antecedentes</a><a href="../requisitos-concurso-docente/">Requisitos</a><a href="../#planes">Planes</a>
+      </nav>
+      <div class="acceso"><a class="ingresar" href="https://magisteriostoa.lat/#inicio">Ingresar</a><a class="boton boton-tinta acceso-crear" href="https://magisteriostoa.lat/#crear">Crear cuenta gratis</a></div>
+    </div>
+  </header>
+  <main id="contenido" tabindex="-1">
+
+    <section class="portada" aria-labelledby="titulo">
+      <div class="marco">
+        <p class="ceja portada-ceja">HERRAMIENTA GRATUITA · VALORACIÓN DE ANTECEDENTES</p>
+        <h1 id="titulo">Calculadora orientativa de<br><em>Antecedentes Docentes</em></h1>
+        <p class="bajada">Estima en segundos cuántos puntos sumarías por posgrados, cursos de formación continua, experiencia certificada y Saber Pro. Referencia orientativa: confirma siempre las tablas vigentes en el acuerdo oficial de tu convocatoria CNSC.</p>
+      </div>
+    </section>
+    <section class="laboratorio seccion" aria-labelledby="titulo-calc">
+      <div class="marco laboratorio-malla">
+        <form class="cuaderno" id="calc-antecedentes-publica">
+          <div class="folio"><span>ESTIMACIÓN ORIENTATIVA</span><span id="calc-total-publico">0 / 100</span></div>
+          <div class="cuaderno-cuerpo">
+            <h2 id="titulo-calc">Ingresa tus soportes acreditables</h2>
+            <p class="nota" id="calc-desglose-publico" role="status" aria-live="polite"></p>
+            <div style="display:grid;gap:14px;margin-top:16px">
+              <label for="ant-posgrado"><b>Posgrado adicional en educación o área afín (máx. 45 pts con formación)</b>
+                <select id="ant-posgrado" class="selector-desplegable" style="margin-top:6px">
+                  <option value="0">Sin posgrado adicional (0 pts)</option>
+                  <option value="20">Especialización (20 pts orientativos)</option>
+                  <option value="35">Maestría (35 pts orientativos)</option>
+                  <option value="45">Doctorado (45 pts orientativos)</option>
+                </select>
+              </label>
+              <label for="ant-cursos"><b>Cursos de formación continua vigentes (1 pt c/u, máx. 5)</b>
+                <input id="ant-cursos" type="number" min="0" max="5" step="1" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(23,40,70,.2);margin-top:6px">
+              </label>
+              <label for="ant-exp-mismo"><b>Años de experiencia docente en el mismo cargo/área (4 pts/año, máx. 35 pts experiencia)</b>
+                <input id="ant-exp-mismo" type="number" min="0" max="30" step="0.1" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(23,40,70,.2);margin-top:6px">
+              </label>
+              <label for="ant-exp-otro"><b>Años de otra experiencia docente o profesional relacionada (3 pts/año)</b>
+                <input id="ant-exp-otro" type="number" min="0" max="30" step="0.1" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(23,40,70,.2);margin-top:6px">
+              </label>
+              <label for="ant-saberpro"><b>Resultados Saber Pro (orientativo, excluyente)</b>
+                <select id="ant-saberpro" class="selector-desplegable" style="margin-top:6px">
+                  <option value="0">Sin quintil superior acreditado (0 pts)</option>
+                  <option value="10">Quintil 4 (10 pts orientativos)</option>
+                  <option value="15">Quintil 5 (15 pts orientativos)</option>
+                </select>
+              </label>
+              <label style="display:flex;gap:10px;align-items:center"><input id="ant-b2" type="checkbox"> <span>Certificado oficial de idioma nivel B2 o superior (+5 pts orientativos)</span></label>
+            </div>
+          </div>
+        </form>
+        <div class="laboratorio-texto">
+          <p class="ceja">INTEGRA LAS CUATRO ETAPAS</p>
+          <h2>Combina tus antecedentes con tus simulacros</h2>
+          <p>Dentro de Stoa guardas tus antecedentes por cargo exacto (docente de aula, orientador, coordinador, rector o director rural) y ves tu proyección integral junto a la prueba escrita, psicotécnica y entrevista.</p>
+          <div class="portada-acciones" style="margin-top:20px">
+            <a class="boton boton-oro" href="https://magisteriostoa.lat/#crear">Crear cuenta gratis</a>
+            <a class="enlace" href="../requisitos-concurso-docente/">Revisar checklist VRM y SIMO →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie"><div class="marco pie-malla"><div><a class="marca" href="../" aria-label="Magisterio Stoa"><svg viewBox="0 0 36 36" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M18 2 34 8v3H2V8l16-6ZM5 14h4v14H5zm7 0h4v14h-4zm8 0h4v14h-4zm7 0h4v14h-4zM2 31h32v3H2z"/></svg><span><b>Stoa</b><small>MAGISTERIO</small></span></a><p>Preparación independiente para docentes en Colombia.</p><p>Sin afiliación a la CNSC ni al Ministerio de Educación.</p></div><nav aria-label="Información"><a href="../">Inicio</a><a href="../calculadora-antecedentes/">Calculadora de antecedentes</a><a href="../requisitos-concurso-docente/">Requisitos y VRM</a><a href="https://magisteriostoa.lat/#legal/terminos">Términos de uso</a><a href="https://magisteriostoa.lat/#legal/privacidad">Datos personales</a></nav></div><div class="marco pie-firma"><span>Estudio serio y sin rodeos para el Concurso Docente.</span><a href="../">Ver todas las especialidades →</a></div></footer>
+</body>
+</html>

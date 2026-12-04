@@ -55,6 +55,76 @@ const casos = {
       ["Comparar el volumen inicial con el final y usar ese aumento para concluir que la cantidad total de sal también se duplica.", "El volumen aumenta por el agua añadida, que no aporta sal. Para interpretar la dilución hay que distinguir cuánto soluto hay en total y cuánto hay por unidad de volumen."],
     ],
   },
+  matematicas: {
+    area: "MATEMÁTICAS · FUNCIONES", titulo: "¿Crece siempre igual?",
+    contexto: "En noveno, un grupo analiza una tabla de cobro de un servicio donde por 1 hora se pagan $12.000, por 2 horas $19.000 y por 3 horas $26.000. Un estudiante asegura que la relación es directamente proporcional porque cada hora adicional suma siempre $7.000.",
+    pregunta: "¿Qué verificación permite contrastar si la relación es directamente proporcional?", correcta: 1,
+    opciones: [
+      ["Comprobar que la diferencia entre valores consecutivos de la tabla se mantiene constante en $7.000 por cada hora.", "Comprobar la diferencia constante confirma un comportamiento lineal o afín, pero no basta para saber si existe proporcionalidad directa, pues no verifica si hay cargo fijo."],
+      ["Calcular el cociente entre el pago y las horas en dos filas distintas y verificar qué valor corresponde a cero horas.", "Si el cociente varía ($12.000 frente a $9.500) y en cero horas existe un cargo fijo de $5.000, la relación es lineal afín y no directamente proporcional."],
+      ["Graficar los tres puntos en el plano cartesiano y verificar si quedan alineados sobre una misma recta creciente.", "Que los puntos se alineen sobre una recta creciente ocurre tanto en funciones proporcionales como en funciones afines que no pasan por el origen."],
+    ],
+  },
+  lenguaje: {
+    area: "LENGUA CASTELLANA · ARGUMENTACIÓN", titulo: "¿Hecho o postura?",
+    contexto: "Al analizar una columna de opinión sobre el horario escolar, varios estudiantes de octavo subrayan únicamente las cifras de asistencia y concluyen que el texto es completamente informativo y carece de postura del autor.",
+    pregunta: "¿Qué tarea de lectura ayuda a identificar cómo se construye la postura en la columna?", correcta: 2,
+    opciones: [
+      ["Pedirles que resuman en un párrafo las cifras de asistencia citadas y verifiquen si provienen de una fuente oficial.", "Verificar las cifras evalúa la confiabilidad de los datos, pero deja sin analizar cómo el autor los selecciona y los interpreta para defender una tesis."],
+      ["Solicitarles que comparen la extensión del primer párrafo con el último para ubicar dónde aparece el cierre del texto.", "Medir la extensión de los párrafos solo observa un rasgo superficial de forma y no muestra qué tesis sostiene el columnista ni qué juicios de valor emplea."],
+      ["Rastrear expresiones valorativas y analizar para qué conclusión usa el autor esas cifras frente a otras posibles interpretaciones.", "Examinar los marcadores valorativos y la función argumentativa de los datos muestra cómo un texto de opinión usa hechos verificables para sustentar una tesis."],
+    ],
+  },
+  preescolar: {
+    area: "PREESCOLAR · EXPLORACIÓN Y JUEGO", titulo: "¿Planear o dirigir cada gesto?",
+    contexto: "En transición, al disponer materiales reciclados para construir puentes de juguete, la docente observa que dos niños prueban apilar tubos en diagonal y la estructura cae dos veces seguidas. Otra niña les dice que lo hagan igual al modelo del tablero.",
+    pregunta: "¿Qué intervención docente favorece la exploración y la resolución de problemas en esta edad?", correcta: 0,
+    opciones: [
+      ["Preguntarles qué ocurrió cuando los tubos se inclinaron y proponerles probar otra base o apoyo que elijan con el material.", "Formular preguntas abiertas a partir de lo que observaron sostiene su iniciativa, promueve la indagación propia del nivel y les permite comprobar sus hipótesis mediante el juego."],
+      ["Armar frente a ellos un puente estable paso a paso para que lo repliquen exactamente igual antes de jugar.", "Mostrar un único modelo para copiar resuelve rápido la caída, pero reemplaza el ensayo autónomo y limita la capacidad de probar alternativas propias."],
+      ["Retirar los tubos inclinados y entregarles fichas encajables prediseñadas para evitar que se frustren con el material.", "Cambiar por fichas prediseñadas elimina el reto constructivo en lugar de acompañar la frustración como oportunidad para observar el equilibrio y el soporte."],
+    ],
+  },
+  ingles: {
+    area: "INGLÉS · ENFOQUE COMUNICATIVO", titulo: "¿Traducir palabra por palabra?",
+    contexto: "En séptimo, al leer un correo corto en inglés sobre una salida pedagógica, la mayoría del grupo se detiene en la primera frase desconocida y pide traducir cada palabra antes de responder cuándo y dónde será el encuentro.",
+    pregunta: "¿Qué estrategia didáctica desarrolla mejor la comprensión lectora comunicativa en este momento?", correcta: 1,
+    opciones: [
+      ["Leer el texto en voz alta en español desde el inicio para que el grupo comprenda todas las palabras antes de responder.", "Traducir el texto completo quita la oportunidad de procesar pistas en inglés y refuerza la dependencia de la traducción literal para acceder al sentido global."],
+      ["Orientar una búsqueda rápida de fechas, lugares y palabras transparentes para inferir el propósito antes de aclarar léxico clave.", "Usar escaneo y claves contextuales permite cumplir la tarea comunicativa real y enseña a tolerar vocabulario desconocido sin bloquear la lectura."],
+      ["Copiar en el tablero todas las palabras nuevas con su conjugación y posponer las preguntas del correo para la semana siguiente.", "Aislar listas de vocabulario fuera del propósito del mensaje desconecta la lectura de su sentido comunicativo y frena la comprensión situada."],
+    ],
+  },
+  ciencias: {
+    area: "CIENCIAS NATURALES · INDAGACIÓN", titulo: "¿Cuál variable causó el cambio?",
+    contexto: "En sexto, un equipo quiere probar si la luz afecta la germinación de fríjoles. Colocan un frasco junto a la ventana con algodón húmedo y otro en un armario oscuro con algodón seco. A los cinco días concluyen que sin luz ninguna semilla germina.",
+    pregunta: "¿Qué orientación permite que los estudiantes identifiquen la falla experimental?", correcta: 2,
+    opciones: [
+      ["Pedirles que repitan el mismo montaje con más semillas en ambos frascos para obtener un promedio más confiable.", "Aumentar el número de semillas mejora el tamaño de la muestra, pero mantiene el error de diseño porque ambos frascos siguen diferenciándose en humedad y luz."],
+      ["Sugerirles que busquen en el libro de texto si los fríjoles necesitan luz para germinar y corrijan su conclusión escrita.", "Consultar el libro entrega el dato teórico, pero no enseña a los estudiantes a detectar por qué su experimento no puede respaldar la conclusión que formularon."],
+      ["Preguntarles qué condiciones cambiaron entre un frasco y otro y cómo ajustar el montaje para variar únicamente la luz.", "Identificar que variaron luz y humedad al mismo tiempo lleva a controlar variables y comprender por qué solo así la evidencia responde la pregunta planteada."],
+    ],
+  },
+  tecnologia: {
+    area: "TECNOLOGÍA E INFORMÁTICA · DISEÑO", titulo: "¿Cambiar el código al azar?",
+    contexto: "En décimo, un grupo programa un semáforo simulado con tres tiempos distintos. Al ejecutarlo, la luz amarilla nunca enciende. Antes de revisar la lógica, varios estudiantes empiezan a modificar valores de tiempo al azar en todo el bloque.",
+    pregunta: "¿Qué acción promueve el pensamiento computacional y la depuración sistemática?", correcta: 0,
+    opciones: [
+      ["Trazar paso a paso las condiciones que activan cada estado y probar un cambio aislado a la vez registrando el resultado.", "Seguir el flujo de estados y aislar una hipótesis por prueba enseña a localizar la causa real del fallo y evita introducir errores nuevos al cambiar múltiples líneas."],
+      ["Borrar el programa actual y entregarles un código completo funcional para que comparen únicamente la pantalla final.", "Sustituir todo el código por una solución terminada impide que analicen por qué su condición lógica no se activaba y reduce la autonomía para depurar."],
+      ["Aumentar la duración de las luces roja y verde para comprobar si la luz amarilla aparecía demasiado rápido para verse.", "Cambiar tiempos al azar sin revisar la condición de encendido mantiene el ensayo no estructurado cuando el fallo puede estar en la transición de estado."],
+    ],
+  },
+  sociales: {
+    area: "CIENCIAS SOCIALES · FUENTES", titulo: "¿Por qué cuentan distinto el mismo hecho?",
+    contexto: "En noveno, al estudiar una huelga histórica regional, el grupo lee un comunicado empresarial y un volante obrero de la misma semana. Un estudiante propone descartar ambos documentos porque se contradicen y concluye que ninguno sirve como fuente.",
+    pregunta: "¿Qué orientación docente fortalece el pensamiento histórico frente a fuentes en tensión?", correcta: 1,
+    opciones: [
+      ["Elegir únicamente el documento que emplee un tono más formal para trabajarlo como la versión objetiva del suceso.", "Asumir que el tono formal equivale a objetividad desconoce que todo actor histórico escribe desde intereses situados y elimina el contraste de perspectivas."],
+      ["Analizar quién produjo cada documento, con qué propósito y qué hechos coinciden o se disputan al contrastarlos con otras fuentes.", "Interrogar la autoría, la intención y los puntos de contraste convierte la contradicción en evidencia histórica clave sobre los actores y el conflicto estudiado."],
+      ["Reemplazar los documentos originales por una línea de tiempo con fechas y lugares para evitar interpretaciones opuestas.", "Limitar el estudio a una cronología omite el análisis crítico de fuentes primarias y deja sin trabajar cómo se construye el conocimiento histórico."],
+    ],
+  },
   pedagogia: {
     area: "BASE COMÚN · EVALUACIÓN", titulo: "¿Qué evidencia importa?",
     contexto: "En una actividad de Sociales, el objetivo es comparar dos testimonios sobre un mismo hecho. Un estudiante con baja visión no logra leer uno de los documentos escaneados.",
@@ -65,6 +135,21 @@ const casos = {
       ["Asignarle una lectura accesible sobre el hecho y pedirle que ordene los eventos.", "La actividad sería accesible, aunque cambia lo que se evalúa. Ordenar hechos no permite valorar cómo compara dos perspectivas."],
     ],
   },
+};
+
+const SLUGS_GUIA = {
+  filosofia: "filosofia",
+  artistica_escenicas: "artes-escenicas",
+  primaria: "primaria",
+  fisica: "fisica",
+  quimica: "quimica",
+  sociales: "ciencias-sociales",
+  matematicas: "matematicas",
+  lenguaje: "lengua-castellana",
+  preescolar: "preescolar",
+  ingles: "ingles",
+  ciencias: "ciencias-naturales",
+  tecnologia: "tecnologia-e-informatica",
 };
 
 const movimiento = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -256,6 +341,11 @@ function mostrarPerfil() {
     li.textContent = tema;
     return li;
   }));
+  const enlaceGuia = document.getElementById("perfil-guia");
+  if (enlaceGuia && Object.hasOwn(SLUGS_GUIA, clave)) {
+    enlaceGuia.setAttribute("href", `./${SLUGS_GUIA[clave]}/`);
+    enlaceGuia.textContent = `Ver guía de ${perfil.nombre}`;
+  }
   ficha.hidden = false;
 
   const oferta = ofertas.get(clave);
