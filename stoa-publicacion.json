@@ -1,11 +1,87 @@
 {
   "formato": 1,
-  "fuente": "3bc6d09578af442c3e1ea83512c50ba446d28d05",
-  "fuenteArbol": "94b545c656192482851282099cb1100ce1502c55",
-  "manifiestoSha256": "8ef5b6354f5133064ce073e29f568998776eafeeb4e929eb7b74fbc09769e760",
-  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/47550942970",
-  "publicoAnterior": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329",
-  "conservados": [],
+  "fuente": "79108f8655aac974a5ead98d48c463c03732165b",
+  "fuenteArbol": "01c75c187dfecf1f2905c17adea0dcc8cc9222e9",
+  "manifiestoSha256": "9092de44160391c41062fb39084d7be6e0bd941a8f37dfddfdac9f8018f9520e",
+  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/47676007192",
+  "publicoAnterior": "72b2afbfb257aaf0b7092975f17dc74e47d9cb50",
+  "conservados": [
+    {
+      "ruta": "assets/Acceso-F7GbZcHO.js",
+      "sha256": "692a2aff44d88fd3836c7af37d367299fe9dec5a5b8eabc8cead4f3f7c759db8",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/app-BSu_383Q.js",
+      "sha256": "e3db779c653c1d2b2d436840fb34babfe0db1aa932d9e52decf5864d7975ae6b",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Concurso-DWOnEr41.js",
+      "sha256": "aed09d841d1a66536cd14bc7fad79d5d6b6959c1e3d89dcc13669d10f2e6bd02",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Consulta-C3wvYt0Y.js",
+      "sha256": "d5d2bb41416427366c62465467a5294418d81f7ff9d11d7a3b63aade82edb2ac",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Errores-DQkWl7W9.js",
+      "sha256": "162e588fb8a981fbd96caa0feaa7f8c13bd8a8505ab1f2e8551e5ad2b96cfdfc",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Legal-DGbiWduL.js",
+      "sha256": "5e3b1465999d8558c9526e29ce85c166f0652882fec2d8294e2af8b254cda1fb",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/ModuloVista-CIFK6J6c.js",
+      "sha256": "828568ad0b4817796edaeb1c3ff1b4fe5ea50f3ae48216cd5c34166c47c4ac1e",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/NormasCasos-YMTyPIwC.js",
+      "sha256": "688a78d6bf71f427fac98f88bae71cb6b4d75dce4e4c9aaaa3fef7362aa2e726",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Perfil-B-HMsFWO.js",
+      "sha256": "007e1ea10a9001834948a7e0932a0bdd3ec17b89897f507b9f245dee015e30f0",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Practica-DUPMgiJS.js",
+      "sha256": "2cdeebdf316b4d2f6a500395a5894c7f518885e389cecaaf54866ece4671bcd6",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Premium-DulKvxqr.js",
+      "sha256": "8aea730c2b41433af072f14f5d691d66e9b31f988193c3678989cf8dfc6c4c06",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Progreso-BbGKN98b.js",
+      "sha256": "00fa1114e4900a286e4ea432cc0d9646dfa83085af0256ca4113f5cf5d19cd44",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Psicotecnica-C8aueFSz.js",
+      "sha256": "5663617e04876b77c835ed65a59fd4573606b9815610bf1eadcf9843b7aba5a1",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Tarjetas-OCIbXyWr.js",
+      "sha256": "4c3fd22bc3eb95b70cab6c593002751a301eb93c9cf0226fe2e0e1ac1914b727",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    },
+    {
+      "ruta": "assets/Temario-fcXYWLt-.js",
+      "sha256": "e95d4416df117dbbdd6b23392fd8ece79e475899dc3852169307b658bfa051bf",
+      "commit": "4d872843b0ac069b1f5fbb3b18e531d02a9a2329"
+    }
+  ],
   "automatizacion_conservada": [
     {
       "ruta": ".github/scripts/mantener_activo.mjs",
