@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "capturado": "2026-12-06T19:23:16.655Z",
+  "capturado": "2026-12-06T21:17:24.296Z",
   "ofertas": [
     {
       "clave": "filosofia",
@@ -50,6 +50,15 @@
     {
       "clave": "ciencias",
       "nombre": "Ciencias naturales",
+      "contexto": "no_rural",
+      "lecciones_propias": 27,
+      "preguntas_propias": 318,
+      "lecciones_comunes": 38,
+      "preguntas_comunes": 492
+    },
+    {
+      "clave": "educacion_fisica",
+      "nombre": "Educación física",
       "contexto": "no_rural",
       "lecciones_propias": 27,
       "preguntas_propias": 318,
