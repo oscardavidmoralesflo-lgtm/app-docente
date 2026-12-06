@@ -115,6 +115,16 @@ const casos = {
       ["Aumentar la duración de las luces roja y verde para comprobar si la luz amarilla aparecía demasiado rápido para verse.", "Cambiar tiempos al azar sin revisar la condición de encendido mantiene el ensayo no estructurado cuando el fallo puede estar en la transición de estado."],
     ],
   },
+  educacion_fisica: {
+    area: "EDUCACIÓN FÍSICA · JUEGO Y DEPORTE", titulo: "¿Veintidós jugadores y un balón?",
+    contexto: "En séptimo, el curso juega fútbol once contra once en media cancha con un solo balón. Al revisar la clase, la docente cuenta que seis estudiantes no tocaron el balón en veinte minutos y que tres se quedaron conversando cerca de la línea. Quiere que cada estudiante tome decisiones de pase y desmarque.",
+    pregunta: "¿Qué ajuste aumenta la participación sin perder el sentido táctico del juego?", correcta: 2,
+    opciones: [
+      ["Mantener el partido y nombrar capitanes a quienes no tocaron el balón, para que dirijan a su equipo.", "Dar el rol de capitán no cambia la estructura del juego: con veintidós jugadores y un balón, las oportunidades de decidir siguen siendo escasas."],
+      ["Reemplazar el partido por ejercicios de pase en filas, para que cada estudiante repita el gesto varias veces.", "Las filas aumentan las repeticiones del gesto, pero quitan la lectura de compañeros y rivales, que es donde se aprende a decidir."],
+      ["Organizar juegos de tres contra tres en varios espacios, con una regla que premie el pase al compañero desmarcado.", "Menos jugadores por balón multiplica las decisiones de cada estudiante, y la regla orienta la atención al desmarque y al pase sin abandonar el juego."],
+    ],
+  },
   sociales: {
     area: "CIENCIAS SOCIALES · FUENTES", titulo: "¿Por qué cuentan distinto el mismo hecho?",
     contexto: "En noveno, al estudiar una huelga histórica regional, el grupo lee un comunicado empresarial y un volante obrero de la misma semana. Un estudiante propone descartar ambos documentos porque se contradicen y concluye que ninguno sirve como fuente.",
@@ -150,6 +160,7 @@ const SLUGS_GUIA = {
   ingles: "ingles",
   ciencias: "ciencias-naturales",
   tecnologia: "tecnologia-e-informatica",
+  educacion_fisica: "educacion-fisica",
 };
 
 const movimiento = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -290,6 +301,7 @@ const temarios = {
   ingles: ["humanidades", "Enfoque comunicativo", "Estrategias de lectura", "Escucha e inteligibilidad"],
   ciencias: ["ciencias", "Indagación y análisis de evidencias", "Células, herencia y ecosistemas", "Materia, energía y ambiente"],
   tecnologia: ["ciencias", "Uso seguro y crítico de la tecnología", "Diseño y prueba de prototipos", "Pensamiento computacional y programación"],
+  educacion_fisica: ["artes", "Competencia motriz y progresión", "Expresión corporal y convivencia", "Autocuidado y evaluación formativa"],
   sociales: ["humanidades", "Tiempo histórico y fuentes", "Territorio y cartografía", "Estado y participación"],
   artistica_escenicas: ["artes", "Acción dramática", "Cuerpo y espacio", "Voz y escucha"],
 };
@@ -593,6 +605,12 @@ function prepararSelectorDeRutas() {
       ["Diseño e impacto ambiental", "Prueba un prototipo y compara el impacto de los materiales desde su origen hasta su disposición final."],
       ["Algoritmos y proyectos de aula", "Descompón un problema en pasos y planea cómo probar tu algoritmo con los recursos del colegio."],
       ["Evaluación de procesos y productos", "Revisa la bitácora y el prototipo del grupo. Usa una rúbrica para proponer una mejora."],
+    ] }],
+    ["educacion_fisica", { alcance: orientativa, etapas: [
+      ["Competencia motriz", "Gradúa una tarea de lanzar y recibir para que cada estudiante tenga un reto a su alcance."],
+      ["Expresión corporal y convivencia", "Diseña una secuencia sin palabras y acuerda con el grupo cómo responder a una burla."],
+      ["Juego, deporte e inclusión", "Ajusta reglas y espacios para que más estudiantes decidan en el juego, con o sin discapacidad."],
+      ["Autocuidado y evaluación", "Compara a cada estudiante con su propia marca y usa varias evidencias para retroalimentar."],
     ] }],
   ]);
 
