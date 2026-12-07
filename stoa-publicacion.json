@@ -1,110 +1,110 @@
 {
   "formato": 1,
-  "fuente": "b48598f342699c3457943d3cbf6cf3d108a24b9a",
-  "fuenteArbol": "3c51f5144c333795f252aa23ee38385e2b8be5ca",
-  "manifiestoSha256": "47525d7a92464b018f43094a890da11834b12fecebc17e65dd453c90e92e0566",
-  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/47905198063",
-  "publicoAnterior": "3f78564e27912e7475c3953d669d5e62699702e2",
+  "fuente": "f03cd51ff445c42ed10d76c3d7af7552216a89cc",
+  "fuenteArbol": "3a71cd191db3a4716f43d2c4e8c029a87080dd3e",
+  "manifiestoSha256": "d72b6629d3a92c25d1aedde0564d3c4832ccc47d4f1b2753d0dd1d6f9a407e5d",
+  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/47919682015",
+  "publicoAnterior": "d5a35f21d6119dff8b0a537fde95041f44237603",
   "conservados": [
     {
       "ruta": "assets/Acceso-OO5Csj1h.js",
       "sha256": "61f760e91d17cda03b12e0ec5515360f7780a7a7f5a598fe0ae617dba58e885a",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/app-CxeDeIyL.js",
       "sha256": "2d0c85af4e6ac5f3cb0ef555352858bc1b9941c58fc88a92ed8c106bdf8b6fb1",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/ArticuloNormograma-DxdWgpTC.js",
       "sha256": "a257fb5cb7f564d2b65914d1188ea944bcb6c23460d063b966fd8a44a9f93d6d",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Buscador-CT1PD69w.js",
       "sha256": "fc127a58cc655b2c6c76ef4e7206f70321080838213caf9ed3d745a37eac6ca0",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Concurso-BH6ohmpw.js",
       "sha256": "3d90b367e909776d14783258681b11747f99f57129a32502ee4c2bf8fa1a1b42",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Consulta-CiLISgJR.js",
       "sha256": "c2317a5a43f7962f4d697f67a4cd5ca0c3e28c717162ec0cc132d51d189e027c",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Errores-Bqf0JcfC.js",
       "sha256": "96345cfbf0b1afee89d4612655342697732b51d63e95a0df31174886049c897e",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/fuentes-B0t0qUn-.js",
       "sha256": "4b13f7cdd9847fdb6f98642d8cf917129bce274de2c80a81baa8b2fb7c0aa312",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/HistorialSimulacros-CDmPnq7D.js",
       "sha256": "bc8e3415f3e3165c2eef8d416022e50cb3f93f69ef6240e5e97f30a32916f71a",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Legal-CbA-S45B.js",
       "sha256": "405f64f2753d468f6bf66185c81aca20e2df81beb0b036c71d07934c0b3def71",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/ModuloVista-Yl6PSOx1.js",
       "sha256": "5296077e04abafed7174ae28ba3e450c1c32150c271c1f33b716eccfc1fc914f",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/NormasCasos-Bxxa1mdo.js",
       "sha256": "53ff57439dfe53254a9519bc656a9729fc3974817fac18915573862c30ee3556",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/normograma-BVM7vakM.js",
       "sha256": "8564b7f89446edeac48cd2b545904a5309891d94c5045559c2655261b99e99be",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Perfil-BQ4cTXFP.js",
       "sha256": "464657d758d3d4010c84e518cf24eb3b9f06e7b29fd9b17b330d36f2c41645e0",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Practica-DSXYYDvZ.js",
       "sha256": "57c39c24f8b21f4b025e4a10ba2177adf5c6e4ffe322a442ef80624db3396e3f",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Premium-HpsZrIok.js",
       "sha256": "eceae8fe3a16dbda4253505a27cc471232d043415dfbc6010eafe036b5f9698b",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Progreso-hpY9LptQ.js",
       "sha256": "5e4cf0825f7f301afcdd660cba2fba9882ea72915f2e27673332a33399ce9fb8",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Psicotecnica-XSn9GIRA.js",
       "sha256": "9f6f3b6582e8e65d528de1683eb2f2d6dd2886e5db0983c88fb21f16b9f476cb",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Tarjetas-emhGHlCv.js",
       "sha256": "6cb02aa2c0ad6f0a471b2526e447aa9586e5e5a7b8e76fee72f29978c6680091",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     },
     {
       "ruta": "assets/Temario-DZFFEEay.js",
       "sha256": "60be8c86f61c569d08c985e068176fdf6c5bcd2e0eec4f64d0db93f631984210",
-      "commit": "d40e0dc998ba8d296b34dbd7b0d7cf3a7a699b3f"
+      "commit": "3f78564e27912e7475c3953d669d5e62699702e2"
     }
   ],
   "automatizacion_conservada": [
