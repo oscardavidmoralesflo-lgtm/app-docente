@@ -6,7 +6,7 @@
   "start_url": "./#inicio",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#0E1022",
   "theme_color": "#0A0C1C",
   "categories": ["education"],

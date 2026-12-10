@@ -1,90 +1,210 @@
 {
   "formato": 1,
-  "fuente": "8e6a83e057ea3ce0122c8bb178d3c46fa91732e6",
-  "fuenteArbol": "6550065daa2be68737c00e8dbc7d976f54405793",
-  "manifiestoSha256": "1039eec7a3bab5dda873374a42c6add93a4916151360f0e0bc8c1e1e297c7a12",
-  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/48161593865",
-  "publicoAnterior": "7baedc7ac7a3a7590f0116ccd0db198e5734b466",
+  "fuente": "a1264522ee0537e46403be97d5d022b15da1078c",
+  "fuenteArbol": "7fcd51e5e73069267689ec1ce1f669baca64acf4",
+  "manifiestoSha256": "61148a95ceacc60c284a2e7cb4bf8302f9b566e7731dac089c8d062c56996f72",
+  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/48432036117",
+  "publicoAnterior": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e",
   "conservados": [
     {
       "ruta": "assets/Acceso-DioaG3La.js",
       "sha256": "286a285f6db2fbe9bbd0bf96ca50f71d9192dfcb8c40c68de3394d159e26cd24",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Acceso-Doh0ls8S.js",
+      "sha256": "9ad345986cab8836c56e70fed182f5ce070f256870e5a7d609bc25968789be66",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     },
     {
       "ruta": "assets/app-Ao3j1eSq.js",
       "sha256": "9f32857c564877133bdfadf165292284bc53848654ef848e78ebb9eb6ab17987",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
     },
     {
       "ruta": "assets/app-B7xuQX6u.css",
       "sha256": "c043249917e65f178e3f06743f7f4c07e2dcb411dcf780e28b287d1b2489337c",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/app-D0nY8Jvt.js",
+      "sha256": "d388e346922fc25a94b254ab66beeb282e32c6afa120963d061e88c586e1f2ae",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
+    },
+    {
+      "ruta": "assets/ArticuloNormograma-DfQZAl34.js",
+      "sha256": "b8b9338eaea5fd2eab1b817f4dacf6d1e344d477764c301f183b2d3723d71501",
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Buscador-M-ypfjCf.js",
+      "sha256": "84be0c6b3dea5c4e4ee626527aab0867ff1505be68c1af75d229705c74dfa7d3",
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Candado-BpSfj_y7.js",
+      "sha256": "6ed15d96404c15244b3a7082bb346dbc0267792b80a1853c9478eeb912e76cc3",
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Concurso-DYPxe3G4.js",
+      "sha256": "a1a5ef630656825238e613e390057a7c557288b8d96e9563c4bc4f2d9b8fb28f",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     },
     {
       "ruta": "assets/Concurso-H3RZCrN3.js",
       "sha256": "33ee87ee76bde4068432a33c1c83d42597da7fcc686b5dc913b17fe7e67e4fca",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
     },
     {
       "ruta": "assets/Consulta-2bXhEy8o.js",
       "sha256": "9fef4832fd7d7410818ce126dea5ad0ef3130877c1c081364b9aaf8f9442b902",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Consulta-2nzGuAtu.js",
+      "sha256": "1e0b4cc6dc117a32f06d5609aad84057dffd68d6fadd9013ea721b5c8cb2f42c",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
+    },
+    {
+      "ruta": "assets/Errores-BnFdt93X.js",
+      "sha256": "7018cb48ab009acf1a55886ee7dcd56ab42ed61bad8bb9ad3cf5f09cc7c22933",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     },
     {
       "ruta": "assets/Errores-CWqG1c-k.js",
       "sha256": "0638fd386bc6f052ee8367c5b0a285a6ce0fd4a76d52e2eb4921be1055365b51",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/EstadoCobertura-luEjqRwS.js",
+      "sha256": "1d93bb40f92eb3b5c574526e09fb29cef8217bb517699893d3e15e80783e7118",
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/HistorialSimulacros-f7_KvAjE.js",
+      "sha256": "2ed7634cd3c41806c694d2e83afecb93c1529c4ae68bd62cb1c7901177ba6cec",
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/jsxRuntime-Bhgnp1RH.js",
+      "sha256": "58ce0f1635257510a15e50492b644d14496c76e93ac02d7496e10d01a36012d1",
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
     },
     {
       "ruta": "assets/Legal-aV7DGjoK.js",
       "sha256": "644c6737df2a28fb874b3f83e071da4d4e26a7eac994ef1890174c2e546bd28b",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Legal-CRgqLvEn.js",
+      "sha256": "6c82d6f1132123fe89b48aecc11f3db0f8a912a18c584ee54b4a39d435c3270b",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     },
     {
       "ruta": "assets/ModuloVista-B1vVRrNj.js",
       "sha256": "95b60449166aca2ac4fc357df8f5848c99e436001a4f4c90791b99d234bab4f6",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/ModuloVista-DP2PuJlJ.js",
+      "sha256": "d6ad94928aa4bb043b3102d8f8f94f30382ac81185940ed8996657ca45f261ae",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
+    },
+    {
+      "ruta": "assets/NormasCasos-CUSVw9ZQ.js",
+      "sha256": "8618783f3c367b1eb10aa80527bae95b8e2af1d4b2cd8d3d1083a937280f63bd",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     },
     {
       "ruta": "assets/NormasCasos-fwd1badk.js",
       "sha256": "0f44276183f3081295df88e8bf7ffe153e5fa4923955965642f693cc99c2b695",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/normograma-jzVn3Mrr.js",
+      "sha256": "15c50470bd36e711ab6b9c576f7f23dd5839f6c593e780ca996e18e9646bacdb",
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Perfil-BDa9bc7i.js",
+      "sha256": "aced11d7bd01f975d8e196d4b051ebbccbed479b30c1932d122c5a13977d3ec0",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     },
     {
       "ruta": "assets/Perfil-CEA29bz3.js",
       "sha256": "3b641cd0766043cb84b59d8131dc44ca5fa6d98d209978e8c50aa7c242447219",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
     },
     {
       "ruta": "assets/Practica-CiTrOD2C.js",
       "sha256": "fe6d0821a7f6eb70c29225229917649110a19b887a07d9d0080ab11cfeb42aad",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Practica-CqhX3aNU.js",
+      "sha256": "315aabf2e6ad443f95e80b5d045a8de4704c23ffc57604f2401ccfa4693f62f0",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     },
     {
       "ruta": "assets/Premium-Bjom1M2q.js",
       "sha256": "9250fbebd87464adac7f90a3d31c404c09df60b26c6328c801124d063d70476c",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Premium-DkeBB9ed.js",
+      "sha256": "3737f698ec0e0aef76a77f9155bc9c89a7f21bab409688b6871cc5ba68fe97ee",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
+    },
+    {
+      "ruta": "assets/Progreso-CAeD2rb2.js",
+      "sha256": "bae4d4a824369301d4b08aedb9a972c4b8fe1f2ead2b759e610d5a886597773e",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     },
     {
       "ruta": "assets/Progreso-m_eQeq1I.js",
       "sha256": "c76fe6de1180fae914d985ec4845393195975b4c867a28b04e798bfa8a9c0773",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Psicotecnica-B9OmK8bC.js",
+      "sha256": "841fe29ad2d94c508908f69b5214628727f67846d53a28afb9fb1a96c0a3446e",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     },
     {
       "ruta": "assets/Psicotecnica-nB4ma0VG.js",
       "sha256": "3956be051cfbf42fd6616924abbf5289a1ccf8c7eacd866ebb8b51708639d059",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/ReportarError-5R6Q4vQw.js",
+      "sha256": "519a50c1e15949b48fa968b2431d0d1a49abfb3bd3b3b6aba2b0a9c6983b1197",
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/SoporteStoa-pMS95YYC.js",
+      "sha256": "5464effe8602fb4afe8eb3f9df1d3092459f86ad2de8e5861e45518195c59c3c",
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Tarjetas-BquI87hY.js",
+      "sha256": "7323cb83fe8671e0f74497b937ca18003f47cdcc98f9f86b1172c861345b2996",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     },
     {
       "ruta": "assets/Tarjetas-Ca1kP5B7.js",
       "sha256": "f853954e63228278240e25d3160b78a28a98cb7188485f90f2a941b65fe8b9c4",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
     },
     {
       "ruta": "assets/Temario-CEy_eHcT.js",
       "sha256": "bbff5a5fb4027e21dee04f752a6a49b4ea58a3fa8c425829bed54d049157c1f8",
-      "commit": "d5a35f21d6119dff8b0a537fde95041f44237603"
+      "commit": "7baedc7ac7a3a7590f0116ccd0db198e5734b466"
+    },
+    {
+      "ruta": "assets/Temario-DK14lV6L.js",
+      "sha256": "bcbc24ada253b49a72c939c124340523d44753a6f9e65beb5ad202da6d089dcd",
+      "commit": "ddcf83fcab0a4443f18264b1cbd65a425bccc31e"
     }
   ],
   "automatizacion_conservada": [
