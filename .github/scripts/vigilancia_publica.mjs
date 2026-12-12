@@ -168,7 +168,7 @@ export async function verificar({ fetcher }) {
 }
 
 function destinoIssues(env) {
-  exigir(typeof env.GITHUB_TOKEN === 'string' && /^[A-Za-z0-9_-]{12,255}$/.test(env.GITHUB_TOKEN), 'Falta el token efímero de GitHub');
+  exigir(typeof env.GITHUB_TOKEN === 'string' && /^[A-Za-z0-9._~+/=-]{12,1024}$/.test(env.GITHUB_TOKEN), 'Falta el token efímero de GitHub');
   if (env.STOA_ISSUES_TOKEN == null || env.STOA_ISSUES_TOKEN === '') return { repo: REPO_PUBLICO, token: env.GITHUB_TOKEN };
   // El prefijo descarta PAT clásicos; Halley debe limitar el fine-grained a
   // Issues read/write de stoa. Este script no puede certificar su configuración.
