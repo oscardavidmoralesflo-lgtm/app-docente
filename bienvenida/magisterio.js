@@ -1,4 +1,5 @@
 import { instanteISO } from "./oferta.js";
+import { propagarCampanaEnLanding } from "./campana.js";
 
 if (location.hostname === "stoa-app-docente.onrender.com") {
   location.replace("https://magisteriostoa.lat/bienvenida/" + location.search + location.hash);
@@ -824,3 +825,4 @@ if ("IntersectionObserver" in window) {
 }
 document.fonts?.ready.then(programarControlesMoviles);
 programarControlesMoviles();
+propagarCampanaEnLanding();

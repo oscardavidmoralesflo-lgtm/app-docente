@@ -1,5 +1,9 @@
 // Caso interactivo en páginas públicas de especialidad (/bienvenida/<especialidad>/).
 // Sin scripts inline ni cookies; compatible con la CSP estricta de Stoa.
+import { propagarCampanaEnLanding } from "./campana.js";
+
+propagarCampanaEnLanding();
+
 const bloque = document.getElementById("caso-datos");
 const opciones = document.getElementById("caso-opciones");
 const retro = document.getElementById("retro");

@@ -3,9 +3,9 @@
   "tipo": "app",
   "fuente": {
     "repositorio": "oscardavidmoralesflo-lgtm/stoa",
-    "sha": "e733bd84926f046e52e1c203f752a41caeb76eb5",
-    "arbol": "1a4b0ee301461fbdb827ba57d4829f94d2153371",
-    "fechaCommit": "2026-12-09T19:58:02-05:00",
+    "sha": "59072331f3f896cfa745f09d43711a0492fb66b3",
+    "arbol": "41ba9e845c2be5cbb8bcc3d33c6fbcc433ab1cef",
+    "fechaCommit": "2026-12-12T21:08:01-05:00",
     "lockSha256": "2e676b37a2b037a68b2ae9266eaef690264e6f5aad17b2b841af1b10ab112227",
     "node": "24.22.1",
     "vite": "8.3.4",
@@ -178,9 +178,14 @@
       "sha256": "034f0beb043e46f6be9e14144109f32da479e71c6eb6a73410d91821d1223d39"
     },
     {
+      "ruta": "bienvenida/campana.js",
+      "bytes": 4592,
+      "sha256": "580dd5b759b8041894dce335b39c625a012d2df87d116ab59ca6f19875967730"
+    },
+    {
       "ruta": "bienvenida/caso-area.js",
-      "bytes": 2558,
-      "sha256": "19296e1e2766bc97f2f02f992862cdbd862409ff0c9d57e0e9b423afb8935230"
+      "bytes": 2645,
+      "sha256": "bf61e9ba6d7b8f1c96a1661cca4b1c9cdcabf8b0d309691e70e2c1878624ebb7"
     },
     {
       "ruta": "bienvenida/ciencias-naturales/index.html",
@@ -209,13 +214,13 @@
     },
     {
       "ruta": "bienvenida/herramientas-publicas.js",
-      "bytes": 3128,
-      "sha256": "1064e2167f7e46ba8403c71deef82548c5397ee43f9bd9e7d18874ea6a5da75e"
+      "bytes": 3251,
+      "sha256": "c887fd821ab553cdad3052816c03b015e124fa0830480720fe780bbe2f155a9c"
     },
     {
       "ruta": "bienvenida/index.html",
-      "bytes": 50129,
-      "sha256": "b75a9127ca7b36e529d18f2831629d7c30bdd9fd3961d024e0982d212ef4afb0"
+      "bytes": 50133,
+      "sha256": "6c36fe735b4ccbf35f1b917265f3f972ffcdbe5e40329964a59b85c94cf630aa"
     },
     {
       "ruta": "bienvenida/ingles/index.html",
@@ -234,8 +239,8 @@
     },
     {
       "ruta": "bienvenida/magisterio.js",
-      "bytes": 55691,
-      "sha256": "a9843ec04b75c54b39a43fec7993b7b3d8e57d6dc04522e2ef93bfc06ac2c6c4"
+      "bytes": 55776,
+      "sha256": "7be7b80a1c7431611d171b2db056d03295e8dedc37fe8024e68f8b33d15b5d37"
     },
     {
       "ruta": "bienvenida/marcas/mastercard.webp",
@@ -280,7 +285,7 @@
     {
       "ruta": "bienvenida/oferta.json",
       "bytes": 192,
-      "sha256": "ee9d7dcaee490a9cfaf96b36fd1f0549013d272a12188e2a73cd60bdae93192b"
+      "sha256": "6c16d12d041ca06abfbb202e71934d1cc19ad4f426dfdae953171cdfd6430785"
     },
     {
       "ruta": "bienvenida/og-stoa.png",
@@ -383,19 +388,19 @@
       "sha256": "2c3f1b52839a9a7d79c4dd065dd9f6482fe4f7e22fb94f5a832d862f7df39dcc"
     },
     {
-      "ruta": "datos/publico/catalogo-b3f0050fdda8554e03b5a8fe4d77ac39d29732a9625f282fe2b1628da12d2fff.json",
+      "ruta": "datos/publico/catalogo-9f45aad547fc81311233fd65e15f753d499eebbb47714e41a308c63582111474.json",
       "bytes": 5550,
-      "sha256": "b3f0050fdda8554e03b5a8fe4d77ac39d29732a9625f282fe2b1628da12d2fff"
+      "sha256": "9f45aad547fc81311233fd65e15f753d499eebbb47714e41a308c63582111474"
     },
     {
-      "ruta": "datos/publico/perfiles-e37f690f638870e17948a4fb2f087b01cdc7840ad23106ccd9c4d92e663518df.json",
+      "ruta": "datos/publico/perfiles-c2136d97710b5b4a7456375c3e888156b1d2bbf459120cd483ff10b99910f18f.json",
       "bytes": 2317,
-      "sha256": "e37f690f638870e17948a4fb2f087b01cdc7840ad23106ccd9c4d92e663518df"
+      "sha256": "c2136d97710b5b4a7456375c3e888156b1d2bbf459120cd483ff10b99910f18f"
     },
     {
-      "ruta": "datos/publico/planes-6ca57bd0c1271c6ec5c868f2049a545cb44cd7331c9b90b1cd30ffbabc98c728.json",
+      "ruta": "datos/publico/planes-fb83b043e066d2c3996092a5b18b27110ec17df188f07ba15ffb7a474224dd96.json",
       "bytes": 404,
-      "sha256": "6ca57bd0c1271c6ec5c868f2049a545cb44cd7331c9b90b1cd30ffbabc98c728"
+      "sha256": "fb83b043e066d2c3996092a5b18b27110ec17df188f07ba15ffb7a474224dd96"
     },
     {
       "ruta": "icons/apple-touch-icon.png",
@@ -425,7 +430,7 @@
     {
       "ruta": "index.html",
       "bytes": 4889,
-      "sha256": "edb3b5d927ce267fd61b244d72480a38720cd8bbbdcff8da7188a540e880139c"
+      "sha256": "b8c581afaf802e6bc761ab4648f2b291261dc325abc0cd913c7d6ef9a91e6136"
     },
     {
       "ruta": "inicio.js",
@@ -515,7 +520,7 @@
     {
       "ruta": "sw.js",
       "bytes": 10207,
-      "sha256": "829c45d5f484a6420edeaa1080e2710bdfe996986d5ee97ad57754510d725bfa"
+      "sha256": "4603f67245025b65f019c75553fe45f91dae433c9a478370aeb05e93bce4b8b4"
     }
   ]
 }

@@ -1,5 +1,8 @@
 // Herramientas públicas orientativas (Calculadora de antecedentes y Checklist VRM/SIMO).
 // Todo se calcula en el navegador sin guardar datos personales ni enviar archivos.
+import { propagarCampanaEnLanding } from "./campana.js";
+
+if (typeof document !== "undefined") propagarCampanaEnLanding();
 
 // La tabla llega incrustada por scripts/generar_paginas_seo.mjs desde seeds/comun/antecedentes.json
 // (Anexo Técnico CNSC 2026, num. 5.1.4). El cálculo replica calcularAntecedentes de app/src/lib/antecedentes.ts.
