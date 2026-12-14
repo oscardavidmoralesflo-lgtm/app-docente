@@ -208,6 +208,8 @@ function prepararDemo() {
   function mostrarCaso(clave) {
     if (!Object.hasOwn(casos, clave) || clave === claveActiva) return;
     claveActiva = clave;
+    const resultadoPerfil = document.getElementById("resultado-perfil");
+    if (resultadoPerfil) resultadoPerfil.hidden = true;
     const caso = casos[clave];
     if (folio) folio.textContent = `Caso ${orden.indexOf(clave) + 1} de ${orden.length}`;
     for (const campo of ["area", "titulo", "contexto", "pregunta"]) {
@@ -260,10 +262,24 @@ function prepararDemo() {
     explicaciones.hidden = false;
     if (siguiente) siguiente.hidden = false;
     asentarMuestra(explicaciones, 6, 260);
+    const resultadoPerfil = document.getElementById("resultado-perfil");
+    if (claveActiva !== "pedagogia" && !elegida) elegirEspecialidad(claveActiva === "artes" ? "artistica_escenicas" : claveActiva);
+    if (resultadoPerfil) resultadoPerfil.hidden = false;
     emitirEvento("demo_case_answered", { case_id: claveActiva });
   }
 
-  botonesCaso.forEach(boton => boton.addEventListener("click", () => mostrarCaso(boton.dataset.caso)));
+  function seleccionarCaso(clave) {
+    mostrarCaso(clave);
+    if (clave !== "pedagogia") elegirEspecialidad(clave === "artes" ? "artistica_escenicas" : clave);
+  }
+
+  botonesCaso.forEach(boton => boton.addEventListener("click", () => {
+    seleccionarCaso(boton.dataset.caso);
+    if (window.matchMedia("(max-width: 700px)").matches) {
+      tituloCaso?.focus({ preventScroll: true });
+      cuaderno.scrollIntoView({ block: "start" });
+    }
+  }));
   alternativas.forEach((boton, posicion) => {
     boton.addEventListener("click", () => responder(posicion));
     boton.addEventListener("keydown", evento => {
@@ -278,12 +294,13 @@ function prepararDemo() {
   });
   siguiente?.addEventListener("click", () => {
     if (siguiente.hidden) return;
-    mostrarCaso(orden[(orden.indexOf(claveActiva) + 1) % orden.length]);
+    seleccionarCaso(orden[(orden.indexOf(claveActiva) + 1) % orden.length]);
     tituloCaso?.focus();
   });
+  return mostrarCaso;
 }
 
-prepararDemo();
+const cambiarCaso = prepararDemo();
 
 const grupos = {
   humanidades: ["Humanidades y ciudadanía", "Practica cómo interpretar fuentes, justificar una decisión y llevar los conceptos al aula."],
@@ -338,6 +355,52 @@ function capturaReciente(fecha, ahora = Date.now()) {
   return fecha !== null && fecha <= ahora && ahora - fecha <= vigenciaCatalogo;
 }
 
+// Una sola elección para la muestra, el plan y el catálogo. La base común
+// no cambia la especialidad y nunca se confirma una compra desde aquí.
+const selectorRuta = document.getElementById("selector-ruta-materia");
+let elegida = null;
+
+function elegirEspecialidad(clave) {
+  if (!perfiles.has(clave) || !selectorRuta) return;
+  elegida = clave;
+  selector.value = clave;
+  if (selectorRuta.value !== clave) {
+    selectorRuta.value = clave;
+    selectorRuta.dispatchEvent(new Event("input"));
+  }
+  mostrarPerfil();
+  const nombre = perfiles.get(clave).nombre;
+  const elegir = document.getElementById("elegir-cobertura");
+  if (elegir) elegir.textContent = "Revisar o cambiar especialidad";
+  const diagnostico = document.querySelector('[data-cta-location="demostracion"]');
+  if (diagnostico) diagnostico.textContent = "Diagnóstico gratis · " + nombre + " y base común";
+  for (const enlace of document.querySelectorAll('a[data-cta-location]')) {
+    const destino = new URL(enlace.href);
+    if (destino.pathname !== "/" || destino.hash !== "#crear") continue;
+    destino.searchParams.set("especialidad", clave);
+    enlace.href = destino.href;
+  }
+}
+
+function cambiarDesdeSelector(evento) {
+  const clave = evento.target.value;
+  if (!perfiles.has(clave)) return;
+  cambiarCaso?.(clave === "artistica_escenicas" ? "artes" : clave);
+  elegirEspecialidad(clave);
+}
+
+function resumirCobertura(oferta, referencia, nombre) {
+  const visible = referencia && elegida === selector.value;
+  for (const bloque of document.querySelectorAll("[data-resumen-perfil]")) {
+    bloque.hidden = !visible;
+    bloque.textContent = visible
+      ? nombre + " y base común · " + formatoNumero.format(oferta.lecciones_propias + oferta.lecciones_comunes)
+        + " lecciones y " + formatoNumero.format(oferta.preguntas_propias + oferta.preguntas_comunes)
+        + " preguntas de referencia. Confirma la cobertura de tu plaza antes de pagar."
+      : "";
+  }
+}
+
 function mostrarPerfil() {
   const clave = selector.value;
   const perfil = perfiles.get(clave);
@@ -357,6 +420,7 @@ function mostrarPerfil() {
   const enlaceGuia = document.getElementById("perfil-guia");
   if (enlaceGuia && Object.hasOwn(SLUGS_GUIA, clave)) {
     enlaceGuia.setAttribute("href", `./${SLUGS_GUIA[clave]}/`);
+    propagarCampanaEnLanding({ doc: enlaceGuia.parentElement });
     enlaceGuia.textContent = `Ver guía de ${perfil.nombre}`;
   }
   ficha.hidden = false;
@@ -368,6 +432,7 @@ function mostrarPerfil() {
   etiquetaCobertura.hidden = !referencia;
   detalleCobertura.textContent = referencia ? `Datos del ${formatoFecha.format(capturado)}. Consulta la cobertura en tu cuenta.` : "";
   detalleCobertura.hidden = !referencia;
+  resumirCobertura(oferta, referencia, perfil.nombre);
   conteos.hidden = !referencia;
   conteosIds.forEach((id, i) => {
     document.getElementById(id).textContent = referencia ? formatoNumero.format(oferta[camposConteo[i]]) : "";
@@ -449,8 +514,8 @@ async function cargarPerfiles() {
 
 if (selector) {
   selector.addEventListener("input", mostrarPerfil);
-  selector.addEventListener("change", () => {
-    mostrarPerfil();
+  selector.addEventListener("change", evento => {
+    cambiarDesdeSelector(evento);
     if (perfiles.has(selector.value)) emitirEvento("profile_selected", { profile_id: selector.value });
   });
   window.addEventListener("pageshow", mostrarPerfil);
@@ -647,6 +712,12 @@ function prepararSelectorDeRutas() {
 }
 
 prepararSelectorDeRutas();
+selectorRuta?.addEventListener("change", cambiarDesdeSelector);
+document.querySelectorAll('a[href="#precio-premium"]').forEach(enlace => {
+  enlace.addEventListener("click", () => emitirEvento("landing_price_click", {
+    source: enlace.closest("header") ? "cabecera" : "portada",
+  }));
+});
 
 // El contenido permanece visible si no hay animaciones, JavaScript o esta API.
 if ("IntersectionObserver" in window) {
@@ -739,7 +810,7 @@ const portada = document.querySelector(".portada");
 const zonasSinBarra = [document.getElementById("premium"), document.querySelector("footer")].filter(Boolean);
 const soporteWhatsApp = document.getElementById("soporte-whatsapp");
 const zonasSinSoporte = [...document.querySelectorAll(
-  "main a, main button, main input, main select, footer a, [role='alert'], [role='status'], .banner, .vigencia, .medios-wompi, .acceso-movil"
+  "main a, main button, main input, main select, footer a, [role='alert'], [role='status'], .banner, .vigencia, .medios-wompi, .acceso-movil, .paso-premium, .resumen-cobertura, #caso-pregunta"
 )];
 let actualizacionMovil = null;
 let altoAccesoMovil = 0;

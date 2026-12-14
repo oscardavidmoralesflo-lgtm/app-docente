@@ -1732,6 +1732,40 @@ details a { color: var(--lapis); font-weight: 700; }
   }
 }
 
+
+/* Del caso de muestra a la cobertura. */
+.cabecera .planes-movil { display: none; }
+.precio-portada, .entrar-premium, .acciones-ruta .enlace {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: .93rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.precio-portada { color: var(--oro); gap: 6px; margin-top: 6px; }
+.portada .confianza-portada { margin-top: 6px; }
+.acciones-ruta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 20px; }
+.acciones-ruta .boton { margin-top: 0; }
+#precio-premium, #cuaderno { scroll-margin-top: 16px; }
+.resumen-cobertura { margin: 16px 0 8px; padding: 12px 16px; border-left: 3px solid var(--oro); font-size: .97rem; line-height: 1.55; }
+.plan-premium .resumen-cobertura { background: rgba(255,255,255,.07); }
+.plan-premium .paso-premium { margin: 16px 0 12px; }
+.autor-stoa { max-width: 64ch; margin: 12px 0 20px; }
+.plan-premium .entrar-premium { justify-content: center; width: 100%; margin-top: 6px; }
+.cuaderno-acciones .boton { white-space: normal; text-align: center; }
+@media (max-width: 767px) {
+  .cabecera .acceso .acceso-crear[data-cta-location="cabecera"] { display: none; }
+  .cabecera .acceso .planes-movil { display: inline-flex; min-height: 44px; padding: 8px 14px; font-size: .85rem; }
+  .seccion { padding-block: 36px; }
+  .portada-acciones .boton, .portada-acciones .enlace-claro { padding-inline: 10px; font-size: .86rem; }
+  .precio-portada { font-size: .88rem; }
+  .cuaderno-acciones .boton { width: 100%; }
+  .laboratorio-texto .selector-casos { margin-top: 16px; }
+  .portada h1 { font-size: clamp(2rem, 9vw, 3.35rem); }
+}
+
 @media print {
   .cabecera, .acceso-movil, .salto, .soporte-whatsapp { display: none; }
   body, main { padding-bottom: 0; }
