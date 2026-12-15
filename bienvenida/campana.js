@@ -13,6 +13,12 @@ const VALOR_CLIC = /^[A-Za-z0-9._-]{1,200}$/;
 const HASHES_APP = new Set(["#crear", "#premium", "#inicio", "#ruta", "#instalar"]);
 const ORIGEN_PRODUCCION = "https://magisteriostoa.lat";
 
+// Una sola vez por documento, aunque se vuelvan a decorar enlaces al elegir perfil.
+// El módulo opcional no forma parte de la carga local ni detiene la demostración.
+if (typeof window !== "undefined" && window.location?.origin === ORIGEN_PRODUCCION) {
+  void import("./trafico.js").then(({ iniciarMedicion }) => iniciarMedicion(window)).catch(() => {});
+}
+
 export function normalizarCodigoCupon(valor) {
   if (typeof valor !== "string") return null;
   const limpio = valor.trim().toUpperCase();

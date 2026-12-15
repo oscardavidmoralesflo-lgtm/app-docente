@@ -3,10 +3,10 @@
   "tipo": "app",
   "fuente": {
     "repositorio": "oscardavidmoralesflo-lgtm/stoa",
-    "sha": "01b0e2e9a2a85e4ada010344a552febd1a97a3ce",
-    "arbol": "4ccd6a53f92759ec9a07a1b399e75db7bfcbf115",
-    "fechaCommit": "2026-12-14T19:08:38-05:00",
-    "lockSha256": "2e676b37a2b037a68b2ae9266eaef690264e6f5aad17b2b841af1b10ab112227",
+    "sha": "05d0ee2ae37d46ef47fea86752e427949921e7f6",
+    "arbol": "b7d139ed69adcec8664bad95d6f23c3c50f09c5e",
+    "fechaCommit": "2026-12-14T22:09:23-05:00",
+    "lockSha256": "460338b6c8607b95d784e7a8e63e9eed6c0ae007c2b468b27932e3c39006909b",
     "node": "24.22.1",
     "vite": "8.3.4",
     "localConCambios": false
@@ -184,8 +184,8 @@
     },
     {
       "ruta": "bienvenida/campana.js",
-      "bytes": 4592,
-      "sha256": "580dd5b759b8041894dce335b39c625a012d2df87d116ab59ca6f19875967730"
+      "bytes": 4953,
+      "sha256": "4da6a857af07a082843c0e44e30e3adf4812a7a89895adbd091678445f1115a8"
     },
     {
       "ruta": "bienvenida/caso-area.js",
@@ -225,7 +225,7 @@
     {
       "ruta": "bienvenida/index.html",
       "bytes": 51871,
-      "sha256": "b705bfd9a5e395959d96bfe3b7ad821f5f60a0c5c6bea1213f3867d6c764f282"
+      "sha256": "f0ea8847df4bb38510281f20cd3f923dcaa21287b2e285c2bb2f5fa12f567a54"
     },
     {
       "ruta": "bienvenida/ingles/index.html",
@@ -239,8 +239,8 @@
     },
     {
       "ruta": "bienvenida/magisterio.css",
-      "bytes": 52319,
-      "sha256": "402606e8537bab19f5d19abaa08864ed9ea212bf363cb176d50e6ab6dba5218c"
+      "bytes": 52606,
+      "sha256": "e59d47d672b513ff611966cbcfa330d252ee9513928c805370138c2015cc3a18"
     },
     {
       "ruta": "bienvenida/magisterio.js",
@@ -290,7 +290,7 @@
     {
       "ruta": "bienvenida/oferta.json",
       "bytes": 192,
-      "sha256": "d013dfae32769509fb63f62dfec39f9569a0dbe83d4df90d222c2e835512bf41"
+      "sha256": "87f79bc6a87cad79de1261ec08cffe8fe27d11a3f8429fe31d76cdaa01c1a402"
     },
     {
       "ruta": "bienvenida/og-stoa.png",
@@ -393,19 +393,24 @@
       "sha256": "dfd8b08b7353e1a8467ec5695bfce968749fdba308a7ab010f7fa3aa8aed2d9f"
     },
     {
-      "ruta": "datos/publico/catalogo-1c7c7810db8daa8bfd557c04073db6c29ffd21c1bb5e4d4a819bb7f72352d259.json",
+      "ruta": "bienvenida/trafico.js",
+      "bytes": 13615,
+      "sha256": "8d4d47b8b5f571d4af89a7b551bfaf93767bd751d7fbe7b6c09f8ae5b1e71643"
+    },
+    {
+      "ruta": "datos/publico/catalogo-bece1324a32afa86db9f5ff4b0d044ba43643da5a91b53d47de109bb64ffcc7a.json",
       "bytes": 5550,
-      "sha256": "1c7c7810db8daa8bfd557c04073db6c29ffd21c1bb5e4d4a819bb7f72352d259"
+      "sha256": "bece1324a32afa86db9f5ff4b0d044ba43643da5a91b53d47de109bb64ffcc7a"
     },
     {
-      "ruta": "datos/publico/perfiles-a971db13490431ebf5bf5f7602cd85f1dd2ce0582a331099b4eaa3dfbab141df.json",
+      "ruta": "datos/publico/perfiles-b3804a8d273f44396d6ade30e64eee128f0c61e34caa840066564c9df1cac766.json",
       "bytes": 2317,
-      "sha256": "a971db13490431ebf5bf5f7602cd85f1dd2ce0582a331099b4eaa3dfbab141df"
+      "sha256": "b3804a8d273f44396d6ade30e64eee128f0c61e34caa840066564c9df1cac766"
     },
     {
-      "ruta": "datos/publico/planes-6fa43f2188d33de99789250bf3423850477334b618d69782f1d9569add1c0823.json",
+      "ruta": "datos/publico/planes-418bc434258103655f0a0e51bed1fc81b1169febb6b9276fe6ed93bc9b75166b.json",
       "bytes": 404,
-      "sha256": "6fa43f2188d33de99789250bf3423850477334b618d69782f1d9569add1c0823"
+      "sha256": "418bc434258103655f0a0e51bed1fc81b1169febb6b9276fe6ed93bc9b75166b"
     },
     {
       "ruta": "icons/apple-touch-icon.png",
@@ -435,7 +440,7 @@
     {
       "ruta": "index.html",
       "bytes": 4889,
-      "sha256": "5581af2009d75b6a19d347fa19113e9380e13b04dd808e016ae9ace591e46473"
+      "sha256": "d5462f91003ee2cbf06ac23dca83cca71ca83d1d7a295b6237a14efa4c76a196"
     },
     {
       "ruta": "inicio.js",
@@ -525,7 +530,7 @@
     {
       "ruta": "sw.js",
       "bytes": 10346,
-      "sha256": "0c8c0c6cff5bd5877b768a64fd0ea84b61a5b065405933940dfdb62a324d9a2a"
+      "sha256": "30b9def016b47d050579dd1dd6aa69d185089cb839944d9c1b52a4cb02a57848"
     }
   ]
 }

@@ -1510,6 +1510,9 @@ details a { color: var(--lapis); font-weight: 700; }
 }
 .pie-firma a { min-height: 44px; display: inline-flex; align-items: center; color: #d3ddeb; }
 .pie-firma a:hover { color: var(--oro); }
+.pie-medicion { margin-top: 16px; padding-inline-end: 70px; }
+.pie-medicion label { display: flex; align-items: center; gap: 9px; min-height: 44px; width: fit-content; cursor: pointer; }
+.pie-medicion input { flex: none; width: 18px; height: 18px; margin: 0; accent-color: var(--oro); }
 
 /* Botón flotante de soporte WhatsApp */
 .soporte-whatsapp {
