@@ -3,9 +3,9 @@
   "tipo": "app",
   "fuente": {
     "repositorio": "oscardavidmoralesflo-lgtm/stoa",
-    "sha": "e8252a7d6ec96dd77eb374b4f2135afd18c76133",
-    "arbol": "938a94446159ed57d086c5633d3d2b056ceaeab1",
-    "fechaCommit": "2026-12-15T14:01:31-05:00",
+    "sha": "18a5cabe63e54a3d9af5498be638dad8083654ac",
+    "arbol": "d6ca2bf8787bea151e7c1740e051425b8dd24609",
+    "fechaCommit": "2026-12-15T16:58:54-05:00",
     "lockSha256": "460338b6c8607b95d784e7a8e63e9eed6c0ae007c2b468b27932e3c39006909b",
     "node": "24.22.1",
     "vite": "8.3.4",
@@ -224,8 +224,8 @@
     },
     {
       "ruta": "bienvenida/index.html",
-      "bytes": 51871,
-      "sha256": "cb1afb33cd108a92ef77f561147419188911d32545b70b2d6532f60dd27f1098"
+      "bytes": 52008,
+      "sha256": "a164214f8d13639b32d2ed4323ad8ef994976989e1f3269aef232b7ca1263b62"
     },
     {
       "ruta": "bienvenida/ingles/index.html",
@@ -239,8 +239,8 @@
     },
     {
       "ruta": "bienvenida/magisterio.css",
-      "bytes": 52606,
-      "sha256": "e59d47d672b513ff611966cbcfa330d252ee9513928c805370138c2015cc3a18"
+      "bytes": 52822,
+      "sha256": "0163a3eeb43ea96ccc326d0031d2dfeaa95b756aae7dc0c8336a79b09ba5fd5f"
     },
     {
       "ruta": "bienvenida/magisterio.js",
@@ -290,7 +290,7 @@
     {
       "ruta": "bienvenida/oferta.json",
       "bytes": 192,
-      "sha256": "d44c8566b2567c553812e3c90fa9a20f2d9474ea2df449296ac4b87da50e5fbd"
+      "sha256": "b028a04243c7b8c2f09dc34dd95ac8ab1c9eee1a1b895ffd4d1edf7961d54820"
     },
     {
       "ruta": "bienvenida/og-stoa.png",
@@ -398,19 +398,19 @@
       "sha256": "8d4d47b8b5f571d4af89a7b551bfaf93767bd751d7fbe7b6c09f8ae5b1e71643"
     },
     {
-      "ruta": "datos/publico/catalogo-44b14b0ac6050f6f802a041fea2b59ac75677a1813d28b34d7a2f884fb7196a4.json",
+      "ruta": "datos/publico/catalogo-1503e57355ac14464d238a154fb76560afc214ed3f652c7ae3efe278543ae83a.json",
       "bytes": 5550,
-      "sha256": "44b14b0ac6050f6f802a041fea2b59ac75677a1813d28b34d7a2f884fb7196a4"
+      "sha256": "1503e57355ac14464d238a154fb76560afc214ed3f652c7ae3efe278543ae83a"
     },
     {
-      "ruta": "datos/publico/perfiles-4e550f766c9103434bdfb6a659b6a325fc1f857d7fe2066412bbe0af65a599ae.json",
+      "ruta": "datos/publico/perfiles-80047ebc048aa1716f6f28b504ec90d7782d3f1e05bed88ae20ff5168f50fb26.json",
       "bytes": 2317,
-      "sha256": "4e550f766c9103434bdfb6a659b6a325fc1f857d7fe2066412bbe0af65a599ae"
+      "sha256": "80047ebc048aa1716f6f28b504ec90d7782d3f1e05bed88ae20ff5168f50fb26"
     },
     {
-      "ruta": "datos/publico/planes-557099366413391c150ec7c3946543069154cba3bcca3899fb72302b65e6c148.json",
+      "ruta": "datos/publico/planes-2095fc833842d74b4b3ea7cec2759e00b19414103a1842719ba44d2a25cc3499.json",
       "bytes": 404,
-      "sha256": "557099366413391c150ec7c3946543069154cba3bcca3899fb72302b65e6c148"
+      "sha256": "2095fc833842d74b4b3ea7cec2759e00b19414103a1842719ba44d2a25cc3499"
     },
     {
       "ruta": "icons/apple-touch-icon.png",
@@ -440,7 +440,7 @@
     {
       "ruta": "index.html",
       "bytes": 4889,
-      "sha256": "1c1d0f25c3a03201b47977ce1b74c68c59478967548dc23243a06733f82f6c9a"
+      "sha256": "127f975b039c3f8bdaa1eb3714bd774cbbc54703297357353590bc4e322155ba"
     },
     {
       "ruta": "inicio.js",
@@ -530,7 +530,7 @@
     {
       "ruta": "sw.js",
       "bytes": 10346,
-      "sha256": "a27de278d8f267d5923cea2117cdab9f25c11f22a51f6e3ce5c2004bbc53eaa6"
+      "sha256": "90b21e015183b1feb3a148d964949e206f47d0ea484e9de218889df500c2ecde"
     }
   ]
 }

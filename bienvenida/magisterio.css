@@ -1781,6 +1781,10 @@ details a { color: var(--lapis); font-weight: 700; }
     content-visibility: auto;
     contain-intrinsic-block-size: auto var(--alto-previsto);
   }
+  /* Las alturas estimadas de secciones anteriores pueden desplazar un enlace directo. */
+  html:has(main :target) :is(#metodo, #experiencia, #equipo, #preguntas, .comparacion) {
+    content-visibility: visible;
+  }
 }
 
 @media print {
