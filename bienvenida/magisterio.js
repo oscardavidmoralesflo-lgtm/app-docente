@@ -809,6 +809,7 @@ const cabeceraLanding = document.querySelector(".cabecera");
 const portada = document.querySelector(".portada");
 const zonasSinBarra = [document.getElementById("premium"), document.querySelector("footer")].filter(Boolean);
 const soporteWhatsApp = document.getElementById("soporte-whatsapp");
+const controlesPortada = [...(portada?.querySelectorAll("a, button") ?? [])];
 const zonasSinSoporte = [...document.querySelectorAll(
   "main a, main button, main input, main select, footer a, [role='alert'], [role='status'], .banner, .vigencia, .medios-wompi, .acceso-movil, .paso-premium, .resumen-cobertura, #caso-pregunta"
 )];
@@ -821,7 +822,12 @@ function calcularDesplazamientoSoporte(bordeCabecera, enfocado) {
   const caja = soporteWhatsApp.getBoundingClientRect();
   const arribaInicial = caja.top + desplazamientoSoporte;
   const margen = 8;
-  const zonas = [...zonasSinSoporte, enfocado].filter(elemento => elemento && elemento !== soporteWhatsApp)
+  // Mientras la primera pantalla esté ocupada por la portada, los controles del
+  // contenido inferior no pueden coincidir con el botón de soporte.
+  const controles = portada?.getBoundingClientRect().bottom >= innerHeight ? controlesPortada : zonasSinSoporte;
+  const zonas = [...controles, enfocado].filter(elemento => elemento && elemento !== soporteWhatsApp)
+    // Medir un control lejano obligaría a maquetar su sección antes de mostrarla.
+    .filter(elemento => elemento.checkVisibility?.({ contentVisibilityAuto: true }) !== false)
     .map(elemento => elemento.getBoundingClientRect())
     .filter(r => r.width && r.height && r.bottom > bordeCabecera && r.top < innerHeight
       && r.left < caja.right + margen && r.right > caja.left - margen)
@@ -889,11 +895,14 @@ if ("ResizeObserver" in window) {
   const medidasMoviles = new ResizeObserver(programarControlesMoviles);
   [accesoMovil, cabeceraLanding, portada, ...zonasSinBarra].filter(Boolean)
     .forEach(elemento => medidasMoviles.observe(elemento));
+} else {
+  // ResizeObserver ya notifica la primera medida y los cambios de tipografía.
+  // En navegadores anteriores se necesita una primera medición explícita.
+  document.fonts?.ready.then(programarControlesMoviles);
+  programarControlesMoviles();
 }
 if ("IntersectionObserver" in window) {
   const intersecciones = new IntersectionObserver(programarControlesMoviles);
   [portada, ...zonasSinBarra].filter(Boolean).forEach(zona => intersecciones.observe(zona));
 }
-document.fonts?.ready.then(programarControlesMoviles);
-programarControlesMoviles();
 propagarCampanaEnLanding();

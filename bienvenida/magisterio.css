@@ -84,7 +84,7 @@ button, a, select, summary { -webkit-tap-highlight-color: transparent; }
   border: 1px solid var(--linea);
   background: var(--papel);
   color: var(--tinta);
-  font-weight: 760;
+  font-weight: 800;
   box-shadow: var(--sombra-suave);
   transform: translateY(-180%);
 }
@@ -97,7 +97,7 @@ button, a, select, summary { -webkit-tap-highlight-color: transparent; }
 
 h1, h2, h3 {
   font-family: var(--serif);
-  font-weight: 580;
+  font-weight: 600;
   letter-spacing: -.032em;
   line-height: 1.07;
   text-wrap: balance;
@@ -118,7 +118,7 @@ h1 em, h2 em { font-weight: 500; }
   gap: 10px;
   color: var(--oro-tinta);
   font-size: .72rem;
-  font-weight: 820;
+  font-weight: 800;
   line-height: 1.45;
   letter-spacing: .14em;
   margin-bottom: 16px;
@@ -154,7 +154,7 @@ h1 em, h2 em { font-weight: 500; }
   align-items: center;
   gap: 10px;
   min-height: 44px;
-  font-weight: 780;
+  font-weight: 800;
   text-decoration-thickness: 1.5px;
 }
 .enlace:hover { color: var(--oro-tinta); }
@@ -249,7 +249,7 @@ h1 em, h2 em { font-weight: 500; }
 .marca svg { color: var(--oro-tinta); flex: none; }
 .marca span { display: flex; flex-direction: column; }
 .marca b { font: 600 1.9rem/.9 var(--serif); letter-spacing: -.025em; }
-.marca small { font-size: .52rem; line-height: 1; letter-spacing: .21em; font-weight: 820; margin-top: 6px; }
+.marca small { font-size: .52rem; line-height: 1; letter-spacing: .21em; font-weight: 800; margin-top: 6px; }
 
 .navegacion { display: flex; gap: clamp(16px, 2.2vw, 30px); align-items: center; }
 .navegacion a {
@@ -258,7 +258,7 @@ h1 em, h2 em { font-weight: 500; }
   min-height: 44px;
   padding-block: 10px;
   font-size: .88rem;
-  font-weight: 740;
+  font-weight: 700;
   text-decoration: none;
   position: relative;
   white-space: nowrap;
@@ -288,7 +288,7 @@ h1 em, h2 em { font-weight: 500; }
   min-height: 44px;
   padding-inline: 4px;
   font-size: .88rem;
-  font-weight: 760;
+  font-weight: 800;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -340,7 +340,7 @@ h1 em, h2 em { font-weight: 500; }
   max-width: 40ch;
   font-size: clamp(1.08rem, 1.55vw, 1.32rem);
   line-height: 1.46;
-  font-weight: 560;
+  font-weight: 600;
   color: #edf2f8;
 }
 .portada-intro > p.portada-formato {
@@ -391,7 +391,7 @@ h1 em, h2 em { font-weight: 500; }
   color: #e4ecf6;
   font-size: .84rem;
 }
-.confianza-portada li { display: inline-flex; align-items: center; gap: 7px; font-weight: 560; }
+.confianza-portada li { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; }
 .confianza-portada svg {
   flex: none;
   fill: none;
@@ -486,7 +486,7 @@ h1 em, h2 em { font-weight: 500; }
   padding: 8px 14px;
   font-size: .9rem;
   line-height: 1.25;
-  font-weight: 720;
+  font-weight: 700;
   box-shadow: 0 1px 2px rgba(16, 29, 52, 0.04);
 }
 .selector-casos button:hover {
@@ -520,7 +520,7 @@ h1 em, h2 em { font-weight: 500; }
   color: var(--oro-tinta);
   font-size: .68rem;
   line-height: 1.4;
-  font-weight: 820;
+  font-weight: 800;
   letter-spacing: .12em;
   font-variant-numeric: tabular-nums;
 }
@@ -560,7 +560,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   background: var(--crema);
   color: var(--lapis);
   font-size: .78rem;
-  font-weight: 820;
+  font-weight: 800;
 }
 .respuesta b { font-size: .95rem; line-height: 1.55; font-weight: 600; }
 .respuesta:hover {
@@ -633,7 +633,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   border-left-color: #3f7153;
   background: #edf5ec;
 }
-.explicacion-titulo { font-weight: 820; margin-bottom: 4px; color: var(--lapis); }
+.explicacion-titulo { font-weight: 800; margin-bottom: 4px; color: var(--lapis); }
 
 .cuaderno-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
 .cuaderno .enlace { font-size: .88rem; }
@@ -683,7 +683,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   border: 1px solid rgba(120, 86, 34, 0.2);
   color: var(--oro-tinta);
   font-size: .88rem;
-  font-weight: 820;
+  font-weight: 800;
   font-variant-numeric: tabular-nums;
   margin-bottom: 22px;
 }
@@ -719,7 +719,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   border-radius: 12px;
   background-color: var(--papel);
   color: var(--tinta);
-  font-weight: 720;
+  font-weight: 700;
   font-size: 1rem;
   line-height: 1.35;
   cursor: pointer;
@@ -819,12 +819,12 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
 .ruta-ocho-etapas li > span {
   color: var(--oro-tinta);
   font-size: .8rem;
-  font-weight: 820;
+  font-weight: 800;
   letter-spacing: .04em;
 }
 .ruta-ocho-etapas h4 {
   color: var(--lapis);
-  font: 620 clamp(1.15rem, 1.6vw, 1.38rem)/1.22 var(--serif);
+  font: 600 clamp(1.15rem, 1.6vw, 1.38rem)/1.22 var(--serif);
   margin: 7px 0 6px;
 }
 .ruta-ocho-etapas p { margin: 0; color: var(--tinta); font-size: .95rem; }
@@ -837,7 +837,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   border-radius: 999px;
   background: #e7edf6;
   color: #21385b;
-  font: 760 .72rem/1.55 var(--sans);
+  font: 800 .72rem/1.55 var(--sans);
 }
 .ruta-ocho-comun strong {
   margin-inline: 0 6px;
@@ -951,7 +951,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   align-items: center;
   gap: 10px;
   font-size: 1rem;
-  font-weight: 780;
+  font-weight: 800;
   color: var(--papel);
   line-height: 1.35;
 }
@@ -968,7 +968,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   border: 1px solid rgba(228, 194, 130, 0.3);
   color: var(--oro);
   font-size: .7rem;
-  font-weight: 820;
+  font-weight: 800;
   font-variant-numeric: tabular-nums;
 }
 .herramientas dd {
@@ -989,7 +989,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   align-items: center;
   gap: 12px 20px;
 }
-.instalacion h3 { font: 790 1.04rem/1.35 var(--sans); letter-spacing: -.005em; color: var(--papel); }
+.instalacion h3 { font: 800 1.04rem/1.35 var(--sans); letter-spacing: -.005em; color: var(--papel); }
 .instalacion p { margin-top: 5px; color: #d4e0ef; font-size: .9rem; line-height: 1.55; }
 .instalacion .enlace {
   font-size: .88rem;
@@ -1086,7 +1086,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
 }
 .conteos dt { font-size: .78rem; font-weight: 700; color: var(--gris); margin-bottom: 4px; }
 .conteos dd { font-size: .95rem; font-variant-numeric: tabular-nums; }
-.conteos strong { font-size: 1.24rem; font-weight: 820; color: var(--lapis); }
+.conteos strong { font-size: 1.24rem; font-weight: 800; color: var(--lapis); }
 .conteos dd > span { color: #8c8270; margin-inline: 6px; }
 .explorador > .enlace { margin-top: 14px; }
 
@@ -1107,7 +1107,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
 .ficha li {
   border-top: 1px solid var(--linea);
   padding-block: 13px;
-  font-weight: 720;
+  font-weight: 700;
   color: var(--tinta);
 }
 .ficha li::before { content: "↳"; color: var(--oro-tinta); margin-right: 12px; }
@@ -1157,18 +1157,18 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   border: 1px solid var(--oro-borde);
   color: var(--oro);
   font-size: .72rem;
-  font-weight: 820;
+  font-weight: 800;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
 .pliego-planes h3 { font-size: clamp(1.9rem, 2.8vw, 2.75rem); }
 .importe {
-  font: 580 clamp(3.1rem, 5.4vw, 4.9rem)/1 var(--serif);
+  font: 600 clamp(3.1rem, 5.4vw, 4.9rem)/1 var(--serif);
   font-variant-numeric: tabular-nums;
   letter-spacing: -.05em;
   margin-block: 22px 16px;
 }
-.importe > span { font: 780 .76rem/1 var(--sans); letter-spacing: .08em; }
+.importe > span { font: 800 .76rem/1 var(--sans); letter-spacing: .08em; }
 .plan-gratis > p:not(.importe) { color: var(--gris); }
 .alcance-plan { color: #d8e1ee; font-size: 1.02rem; }
 .alcance-plan strong { color: var(--papel); }
@@ -1194,7 +1194,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   left: 0;
   top: 0;
   color: var(--oro-tinta);
-  font-weight: 850;
+  font-weight: 800;
 }
 .plan-premium .lista-plan li::before { color: var(--oro); }
 
@@ -1210,7 +1210,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   display: block;
   color: var(--oro);
   font-size: .64rem;
-  font-weight: 820;
+  font-weight: 800;
   letter-spacing: .13em;
   margin-bottom: 5px;
 }
@@ -1230,7 +1230,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   font-size: .84rem;
   line-height: 1.45;
 }
-#titulo-medios-wompi { font-weight: 760; color: var(--papel); }
+#titulo-medios-wompi { font-weight: 800; color: var(--papel); }
 .medios-wompi ul {
   display: flex;
   flex-wrap: wrap;
@@ -1251,7 +1251,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   border-radius: 8px;
   background: #fff;
   color: var(--tinta);
-  font-weight: 780;
+  font-weight: 800;
   box-shadow: 0 2px 6px rgba(4, 11, 29, 0.16);
 }
 .medios-wompi img { height: 22px; width: auto; object-fit: contain; }
@@ -1293,7 +1293,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
 .comparacion-lista dt,
 .comparacion-lista dd { padding: 18px 22px; margin: 0; }
 .comparacion-lista dt {
-  font-weight: 820;
+  font-weight: 800;
   color: var(--lapis);
   font-size: .96rem;
 }
@@ -1316,7 +1316,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   border-inline-start: 1px solid rgba(63, 113, 83, 0.16);
 }
 .comparacion-lista dd:last-child strong { color: #214a34; }
-.comparacion-lista dd:last-child strong::before { content: "✓"; margin-inline-end: 6px; font-weight: 850; }
+.comparacion-lista dd:last-child strong::before { content: "✓"; margin-inline-end: 6px; font-weight: 800; }
 
 .pasos-compra {
   display: flex;
@@ -1351,7 +1351,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   border: 1px solid rgba(120, 86, 34, 0.22);
   color: #5f4117;
   font-size: .8rem;
-  font-weight: 820;
+  font-weight: 800;
 }
 
 /* Origen y criterios */
@@ -1382,7 +1382,7 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
   border: 1px solid var(--linea);
 }
 .criterios-contenido h3 {
-  font: 790 1.12rem/1.35 var(--sans);
+  font: 800 1.12rem/1.35 var(--sans);
   letter-spacing: -.01em;
   color: var(--lapis);
   margin-block: 16px 8px;
@@ -1408,7 +1408,7 @@ summary {
   padding: 20px 44px 20px 4px;
   font-size: 1rem;
   line-height: 1.45;
-  font-weight: 760;
+  font-weight: 800;
   color: var(--tinta);
   position: relative;
 }
@@ -1530,7 +1530,7 @@ details a { color: var(--lapis); font-weight: 700; }
   color: var(--papel);
   box-shadow: 0 10px 28px -8px rgba(4, 11, 29, 0.55);
   font-size: .84rem;
-  font-weight: 780;
+  font-weight: 800;
   text-decoration: none;
 }
 .soporte-whatsapp:hover {
@@ -1740,7 +1740,7 @@ details a { color: var(--lapis); font-weight: 700; }
   align-items: center;
   min-height: 44px;
   font-size: .93rem;
-  font-weight: 650;
+  font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -1764,6 +1764,20 @@ details a { color: var(--lapis); font-weight: 700; }
   .cuaderno-acciones .boton { width: 100%; }
   .laboratorio-texto .selector-casos { margin-top: 16px; }
   .portada h1 { font-size: clamp(2rem, 9vw, 3.35rem); }
+}
+
+/* En móvil, reservar la altura de las secciones lejanas hasta que se aproximen.
+   El navegador recuerda su medida real. Los enlaces directos y el foco tienen prioridad. */
+@media screen and (max-width: 700px) {
+  #metodo { --alto-previsto: 66rem; }
+  #experiencia { --alto-previsto: 104rem; }
+  #equipo { --alto-previsto: 65rem; }
+  #preguntas { --alto-previsto: 55rem; }
+  .comparacion { --alto-previsto: 50rem; }
+  :is(#metodo, #experiencia, #equipo, #preguntas, .comparacion):not(:target, :focus-within, :has(:target)) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto var(--alto-previsto);
+  }
 }
 
 @media print {
