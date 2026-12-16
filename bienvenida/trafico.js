@@ -137,8 +137,18 @@ export function iniciarMedicion(ventana) {
   let activo = false;
   let observador;
   let alarma;
+  let meta;
+  let vioContenido = false;
+  const mostrarContenido = () => {
+    if (meta && !vioContenido) {
+      vioContenido = meta.rastrearEventoMeta("ViewContent", {
+        content_name: "Magisterio Stoa", content_category: pagina.p_pagina,
+      });
+    }
+  };
   const detener = () => {
     activo = false;
+    meta?.detenerMetaPixel();
     ventana.clearTimeout(alarma);
     observador?.disconnect();
   };
@@ -172,6 +182,18 @@ export function iniciarMedicion(ventana) {
   if (excluir.checked) return;
   activo = true;
   const pagina = origenPagina(ventana);
+  // Si se bloquea el proveedor, la medición propia y la navegación siguen funcionando.
+  if (typeof window !== "undefined" && ventana === window) {
+    void import("./meta-pixel.js").then(modulo => {
+      if (!activo || modulo.preferenciaMeta() === "bloqueada") return;
+      meta = modulo;
+      const actualizar = () => {
+        if (activo && meta.iniciarMetaPixel() && pagina.p_pagina !== "inicio") mostrarContenido();
+      };
+      montarPreferenciaMeta(doc, aviso, modulo, actualizar);
+      actualizar();
+    }).catch(() => {});
+  }
   const visible = () => doc.visibilityState === "visible" && !doc.prerendering;
   function permitido() {
     if (!activo || !visible() || ventana.navigator.onLine === false) return false;
@@ -259,7 +281,7 @@ export function iniciarMedicion(ventana) {
   function clic(e) {
     if (!e.isTrusted || !permitido() || (e.type === "auxclick" && e.button !== 1)) return;
     const el = e.target?.closest?.('a[href],button,summary,input[type="button"],input[type="submit"]');
-    if (!el || el.disabled || el.closest(".pie-medicion") || (e.type === "auxclick" && !el.matches("a[href]"))) return;
+    if (!el || el.disabled || el.closest(".pie-medicion,.aviso-meta") || (e.type === "auxclick" && !el.matches("a[href]"))) return;
     const accion = accionDe(el);
     const zona = zonaDe(el);
     let area = pagina.p_perfil;
@@ -271,6 +293,12 @@ export function iniciarMedicion(ventana) {
     }
     actividad();
     enviar("clic", zona, accion, area);
+    // Reusar la clasificación cerrada. No enviar el enlace, el texto ni las respuestas.
+    if (meta && !["otra", "legal", "responder", "cerrar"].includes(accion)) {
+      if (["precio", "plan", "caso", "perfil", "crear", "premium"].includes(accion)) mostrarContenido();
+      const datos = { accion, zona, pagina: pagina.p_pagina };
+      if (!meta.guardarClicEntrada?.(e, el, datos)) meta.rastrearEventoMeta("ClicStoa", datos);
+    }
     if (accion === "responder" && el.getAttribute("aria-checked") === "true" && !respondidos.has(area)) {
       respondidos.add(area);
       enviar("demo", zona, accion, area);
@@ -285,5 +313,59 @@ export function iniciarMedicion(ventana) {
     if (area === "general") return;
     actividad();
     enviar("perfil", zonaDe(e.target), "cambiar", area);
+    mostrarContenido();
   });
+}
+
+function montarPreferenciaMeta(doc, pie, meta, actualizar) {
+  const panel = doc.createElement("aside");
+  panel.className = "aviso-meta";
+  panel.setAttribute("aria-label", "Medición opcional de anuncios");
+  const grupo = doc.createElement("div");
+  grupo.className = "marco";
+  const explicacion = doc.createElement("p");
+  explicacion.textContent = "¿Nos permites usar cookies de Meta para medir anuncios? Compartiremos con Meta visitas, clics, registros e importes de compra. Puedes cambiar tu elección al pie de la página.";
+  const aceptar = doc.createElement("button");
+  const rechazar = doc.createElement("button");
+  aceptar.type = rechazar.type = "button";
+  aceptar.textContent = "Permitir";
+  rechazar.textContent = "Rechazar";
+  grupo.append(explicacion, aceptar, rechazar);
+  panel.append(grupo);
+  const editar = doc.createElement("button");
+  editar.type = "button";
+  editar.className = "ajustes-meta";
+  pie.append(editar);
+  const reflejar = () => {
+    const estado = meta.preferenciaMeta();
+    editar.hidden = estado === "bloqueada";
+    editar.textContent = estado === "si" ? "Desactivar la medición de anuncios de Meta" : "Configurar la medición de anuncios de Meta";
+    panel.hidden = estado !== "pendiente";
+  };
+  const elegir = permiso => {
+    if (!meta.guardarPreferenciaMeta(permiso)) {
+      explicacion.textContent = "No pudimos guardar la preferencia. La medición de anuncios sigue desactivada.";
+      return;
+    }
+    reflejar();
+    if (permiso) actualizar();
+  };
+  aceptar.onclick = () => elegir(true);
+  rechazar.onclick = () => elegir(false);
+  editar.onclick = () => {
+    if (meta.preferenciaMeta() === "si") elegir(false);
+    else {
+      pie.after(panel);
+      panel.hidden = false;
+      aceptar.focus();
+    }
+  };
+  pie.addEventListener("change", reflejar);
+  window.addEventListener("storage", e => {
+    if (e.key === null || e.key === OMITIR || e.key === "stoa:meta-anuncios-v1") reflejar();
+  });
+  reflejar();
+  const portada = doc.querySelector("main .portada");
+  if (portada) portada.after(panel);
+  else pie.before(panel);
 }

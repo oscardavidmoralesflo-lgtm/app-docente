@@ -1,135 +1,210 @@
 {
   "formato": 1,
-  "fuente": "cabc12f870ea468cc6e4c9ef32125e9aca375242",
-  "fuenteArbol": "46003b7cbf0dcdf16fbfdc1c61d6a6787dbedac2",
-  "manifiestoSha256": "90cdd706fcd5ad9ae849624c60d27b4a7d20dcb27dd85196c9d38e58c251ca3d",
-  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/49892307082",
-  "publicoAnterior": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b",
+  "fuente": "3957e47680806506ac25f723468ea6d5b80a5a44",
+  "fuenteArbol": "8e84423d1781832f1e6d63494feaf26fb6510252",
+  "manifiestoSha256": "0369391957052b8719b9fd8bd1fb427902d19a579159b6d4ca728536ef2f3846",
+  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/49927776109",
+  "publicoAnterior": "0a67054b1a3e690a694f5f2824bb3a31100df442",
   "conservados": [
+    {
+      "ruta": "assets/Acceso-BBEPJ_fd.js",
+      "sha256": "dbed4a2a61905b42b86846a42a510608ea3aa03834324739e87989009735fc56",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
+    },
     {
       "ruta": "assets/Acceso-CYcD2EdE.js",
       "sha256": "61aec26d4ba402ab5e3ed74e2650619ff317dfdc08880cdd58d65c11ac4652bc",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/app-BlApwkWD.js",
+      "sha256": "85130bfa1859a045d3da302aa6d4b5893dbfcd144bc1e4ef6287f348be9428a3",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     },
     {
       "ruta": "assets/app-BWTXfZ46.js",
       "sha256": "8a83e3c5f86bd3d986a6598bb22dcb13e96f61b098febc5a5f4d2b8d79a48ac0",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/ArticuloNormograma-y09GJoKh.js",
       "sha256": "1dc585e5764bfb1a542d8d156869076ca33e8ae6c18e275c2670953e5e75c8e7",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/Buscador-D-k_DvPw.js",
       "sha256": "fad2cbb748deedca60afb1d2cca9ec898e94556c5fbafffbe38066d6409c946c",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/Candado-D2y8zuZl.js",
       "sha256": "7db40502c38a81e4ce7d058170b439f067c6565d1abd2d750110272cc0a02f1d",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/Concurso-7Mne9TV0.js",
       "sha256": "bc16a83e6af9e5cc8cdcb4027b7c82acc29422f8b874ed1b62721ae05a0f2c09",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/Concurso-96WjJVgC.js",
+      "sha256": "0ca573b06975730cb66b5c6da8a78ebb30b228b4a5994c1ae138a18884c79b6f",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
+    },
+    {
+      "ruta": "assets/Consulta-C43Pa4Z6.js",
+      "sha256": "a5f6a506160dc313499091db408f4a02a3658c8e5566d4247a8ad867ef9228bf",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     },
     {
       "ruta": "assets/Consulta-CEhZ2ViD.js",
       "sha256": "5bf832baaa3df1a82692508929a9b44953f04cc523d1a78947e05912d1612930",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/Errores-CDYLkL9s.js",
+      "sha256": "0f436df1b53d830d244a0d41117ce11024f3a278905a22a4862eedc8f09f066d",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     },
     {
       "ruta": "assets/Errores-HjWZrIKu.js",
       "sha256": "8ad7e855a2a38fa955996eb708e897344ae74306eaafa461b3ebbb977129fc13",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/EstadoCobertura-HwFVQYeo.js",
       "sha256": "dc763a80166e7d85081e494ec8c0e40baa6a1941da4a4c322a96469d94f21865",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/GuardarTexto-BNzB8EaY.js",
       "sha256": "b8bc8204505be38c99ba3a7f541180cbf38d4f1fcd8b94962384d8601f57b71a",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/HistorialSimulacros-CoyWbgHL.js",
       "sha256": "5645fbb06f5b980d3cac7ccfcac43a874e66fd1b171461ef523dc3f943b99fdd",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/jsxRuntime-BSGxtCDu.js",
       "sha256": "9ef2ce3cfda2c9e539e7a3797f2fb35eb32fb29336f1f7202745908997b519b9",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/Legal-D0LgzR05.js",
+      "sha256": "8ef74684dd5e247a04b85945bf2a8f9a5f964d137419a451a1c0e5638385103c",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     },
     {
       "ruta": "assets/Legal-Dm16KurP.js",
       "sha256": "ccebcfe29a97ed8d3046bc9145d9ed1c0180f9603f95791fb3844f99f9eec44e",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/ModuloVista-DuUb2iDP.js",
       "sha256": "785bd371a3f1c4ec1c7d9cdf62615f56c6925fecf57d3a422e6fcf9bea14f866",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/ModuloVista-DvuDN2XF.js",
+      "sha256": "bb526ddc6647380d036c38a79e79d9a5313cd0d08ae9e714d74bc65157ef4d72",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
+    },
+    {
+      "ruta": "assets/NormasCasos-BK7ES-ch.js",
+      "sha256": "352f3465e290932a4f01999bd53bbc9db97af0528d8e765aa74933a650106227",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     },
     {
       "ruta": "assets/NormasCasos-D_hFe2Jn.js",
       "sha256": "9aeb2323ef7b8e8a405a3fb148612a7a3f41045c55b88191fe84409ffab68e2d",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/normograma-B8NHx6cr.js",
       "sha256": "27979461c2dfac16e68c2aefddf0838b169de40f6a650108fb5921f440f3ce90",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/Perfil-CloIHYur.js",
       "sha256": "0d1ae81a0fa4f1b782f0c7fde49ffe5199c417ea6523c3d986220489d9398547",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/Perfil-NE8t5MtW.js",
+      "sha256": "6b822f9ea6319f03022128e4e39639acbac9a25c22db2bc3048060f5c123d537",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     },
     {
       "ruta": "assets/Practica-ByAlGI18.js",
       "sha256": "39199b4dd7fc12d5dc75a76d623353c161833ac0c394bed61f8fee698b8c1ff9",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/Practica-ZZwAGMtL.js",
+      "sha256": "231282ae3d360dfaceed32daff011da1a1cca9d861dd68c098cb7801d9213118",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     },
     {
       "ruta": "assets/Premium-DO9kVgoS.js",
       "sha256": "ee68937c2afa5916f1e71a32d879cbafbef9a06010390b6c82681963623ad9d3",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/Premium-xMUEDW6t.js",
+      "sha256": "e604ce795ec54b2cbba2e0fadf5ad8a8e3b0059c390f88700cbcf7ddfe69f76a",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
+    },
+    {
+      "ruta": "assets/Progreso-BrFZsIby.js",
+      "sha256": "c35d6012e9fa14d74ac06fea680b3cf3b3accb9feedaf6ea8617524e25c8c276",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     },
     {
       "ruta": "assets/Progreso-CReJz2JM.js",
       "sha256": "0702f35c6acb51b9258ffe9344673926dfb6aa7ef5e08cde40707774de565307",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/Psicotecnica-CRilQqsF.js",
+      "sha256": "385c3ec1e490377f557e71db5e67586c02ca27ecb45e47ab1d19536ace46ea0c",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     },
     {
       "ruta": "assets/Psicotecnica-MMgKIZ9a.js",
       "sha256": "7c914d26898d63c6d2142e6428124148e114114564a808d4a2a11f99676fbe2c",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/ReportarError-Cfg3fQfX.js",
       "sha256": "e7d4868b6ae94137b47a7283a108512446414513565eef2c3037548b71cf7106",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/SoporteStoa-CuUd1zGV.js",
       "sha256": "21e0ee3aba2f8cc42eb1e65979161241d15460dfd0bc01e94a8e11769105447f",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
     },
     {
       "ruta": "assets/Tarjetas-9Enxjnae.js",
       "sha256": "bc4333efcd8289c2d2d96e2c25f217c907e59482d40e58b85cdc3511ef6ce372",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/Tarjetas-DqLc6sy2.js",
+      "sha256": "acc24626bc5e2c43f61aa4a940a2d399e154c5764a22ed637bd641ca065e6d17",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     },
     {
       "ruta": "assets/Temario-BMz0gSjP.js",
       "sha256": "d3d0b13ef558a10b8c0b1ceb33d078e0129736d1f2b00d2e6304e89cae847488",
-      "commit": "94872747ac8d131c273025c4c345cc636f5a57ed"
+      "commit": "b61cb1d4faf8e3e6c3ee59dedfe2b590a2588a0b"
+    },
+    {
+      "ruta": "assets/Temario-DOyBx1tY.js",
+      "sha256": "624d2575274dd566223f37546d74df16bda705eee66d7840aeb4b6472e7e33a6",
+      "commit": "0a67054b1a3e690a694f5f2824bb3a31100df442"
     }
   ],
   "automatizacion_conservada": [

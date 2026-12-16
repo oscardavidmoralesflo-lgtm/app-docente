@@ -1,0 +1,1 @@
+import{_t as e,t}from"./jsxRuntime-BQys7s-5.js";function n(n){let r=n.filas??3;return t(`div`,{class:`esq`,"aria-busy":`true`,"aria-label":`Cargando`,children:[n.titulo!==!1&&t(e,{children:[t(`div`,{class:`esq-b esq-t`}),t(`div`,{class:`esq-b esq-s`})]}),t(`div`,{class:`esq-grid`,children:Array.from({length:r},()=>t(`div`,{class:`esq-b esq-c`}))})]})}export{n as t};
