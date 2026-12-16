@@ -1,92 +1,11 @@
 {
   "formato": 1,
-  "fuente": "fb7ccd9ec9f5202c01a3fad7ecea93388824e058",
-  "fuenteArbol": "269d065d2eeffb4bdc1be4d222b809d7a48d89ce",
-  "manifiestoSha256": "611bb683c9f11746cb2817230192739a6705144c6a93423d5e7502eea8fc0d88",
-  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/49690161272",
-  "publicoAnterior": "2465287b78127325ee1889f1deb6d26ecefbe01e",
-  "conservados": [
-    {
-      "ruta": "assets/Acceso-C6AJpqlA.js",
-      "sha256": "46c54bb1fd1f97a09fce4c2021c2fb67c98dd7d09762798962a0c10b4d24e9c4",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/app-CtbiBGAp.js",
-      "sha256": "a16285cdc11a4b3194ca78762223598e604dafc7945b450b88ec3d784e5ef3b7",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Concurso-BFlFXs2c.js",
-      "sha256": "e56fbc2b6b4038d20df0258b1588db9c5223be16dcc113596863b85f4fb1b89b",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Consulta-D-vlEt82.js",
-      "sha256": "007f69280d4548084ee357a61896c5d740b2da9e7c3297c64e133dc14551d9b7",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Errores-BZbMAtRF.js",
-      "sha256": "2a98a235a7b797b9e2fce85374ad0a9b8218534c34ccb78874b9ab4e696a6e9d",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Legal-Dv3wPOS9.js",
-      "sha256": "7647db20eca38e737636d6b763c9e3ef8ea11de03c9aed356b9b9062c4e996ae",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/ModuloVista-DzymxqFE.js",
-      "sha256": "26f7875be8d346ec3df5dcfbcc1a0ed9e966729e9de126b70a44c5a340f53bce",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/NormasCasos-BSzcppij.js",
-      "sha256": "4528548aab8ef32e043e33537ddbe0090041569573624e3abb4232f7b3afe0ac",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Perfil-Dtm6T4__.js",
-      "sha256": "b035d992731386252e495f6aed66664167a2ae1ab7f5956cb97a7347102b47a7",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Practica-CsIght_p.js",
-      "sha256": "8e0eb74e8b3e736c6056aa9909086a01c7279e4e04fc39d365c265984bacf55e",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Premium-BOHQtWNB.js",
-      "sha256": "2e8bc8d09e380caacd19b26d82cf95d3d1d697a4a3019089cac34ea905e0ea46",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Progreso-fm_31I7u.js",
-      "sha256": "2e01905950cfa39293e63e6b21749f05d99da498067a2250c609b327af76ea21",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Psicotecnica-CjbvntDH.js",
-      "sha256": "18c6ee11c3b3973cad4b5deafab1407271f90967185b0fa166d04032fdb15e2b",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/SoporteStoa-X82vg8ls.js",
-      "sha256": "ace2f698a7a2f52df813073b8a856f775103a90a0009242413d74dc4502e851f",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Tarjetas-DvSj0BUN.js",
-      "sha256": "0e6f161bf06a333156501e5acc1b7806274ab66aa83ecaf138bb861d1dd774e9",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    },
-    {
-      "ruta": "assets/Temario-Dk0ejObg.js",
-      "sha256": "ea1b6e1454ce81c0b792cacf9438c113aa743eae76d4b5930cb396f685149d1e",
-      "commit": "aef32f37a6116ea932964dcbe46698112d42bed8"
-    }
-  ],
+  "fuente": "9f0618d9be05cde570a94e90566f89ae4ec919b5",
+  "fuenteArbol": "cdcdc340e5f0e1cedd7aa2f2c022ee2933a507d6",
+  "manifiestoSha256": "4022444bb34db1d07983f6a1ae358b7c71536dcca9bdc8e69be60768c55271ce",
+  "ejecucion": "https://github.com/oscardavidmoralesflo-lgtm/stoa/actions/runs/49814051919",
+  "publicoAnterior": "94872747ac8d131c273025c4c345cc636f5a57ed",
+  "conservados": [],
   "automatizacion_conservada": [
     {
       "ruta": ".github/scripts/mantener_activo.mjs",
