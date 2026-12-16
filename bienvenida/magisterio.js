@@ -331,8 +331,12 @@ const perfiles = new Map(Array.from(selector?.options ?? [], opcion => [opcion.v
 const conteosIds = ["propias-lecciones", "propias-preguntas", "comunes-lecciones", "comunes-preguntas"];
 const camposConteo = ["lecciones_propias", "preguntas_propias", "lecciones_comunes", "preguntas_comunes"];
 const camposPerfil = ["clave", "nombre", "contexto"];
-const formatoNumero = new Intl.NumberFormat("es-CO");
-const formatoFecha = new Intl.DateTimeFormat("es-CO", { dateStyle: "medium", timeZone: "America/Bogota" });
+// Solo se muestran cifras y fechas al confirmar la cobertura del catálogo.
+let formatoNumero, formatoFecha;
+const numero = valor => (formatoNumero ??= new Intl.NumberFormat("es-CO")).format(valor);
+const fechaCatalogo = valor => (formatoFecha ??= new Intl.DateTimeFormat("es-CO", {
+  dateStyle: "medium", timeZone: "America/Bogota",
+})).format(valor);
 const etiquetaCobertura = document.getElementById("cobertura-etiqueta");
 const detalleCobertura = document.getElementById("cobertura-detalle");
 const conteos = document.getElementById("conteos-perfil");
@@ -394,8 +398,8 @@ function resumirCobertura(oferta, referencia, nombre) {
   for (const bloque of document.querySelectorAll("[data-resumen-perfil]")) {
     bloque.hidden = !visible;
     bloque.textContent = visible
-      ? nombre + " y base común · " + formatoNumero.format(oferta.lecciones_propias + oferta.lecciones_comunes)
-        + " lecciones y " + formatoNumero.format(oferta.preguntas_propias + oferta.preguntas_comunes)
+      ? nombre + " y base común · " + numero(oferta.lecciones_propias + oferta.lecciones_comunes)
+        + " lecciones y " + numero(oferta.preguntas_propias + oferta.preguntas_comunes)
         + " preguntas de referencia. Confirma la cobertura de tu plaza antes de pagar."
       : "";
   }
@@ -430,12 +434,12 @@ function mostrarPerfil() {
   etiquetaCobertura.dataset.estado = referencia ? "referencia" : "sin-confirmar";
   etiquetaCobertura.textContent = referencia ? "Cobertura de referencia" : "";
   etiquetaCobertura.hidden = !referencia;
-  detalleCobertura.textContent = referencia ? `Datos del ${formatoFecha.format(capturado)}. Consulta la cobertura en tu cuenta.` : "";
+  detalleCobertura.textContent = referencia ? `Datos del ${fechaCatalogo(capturado)}. Consulta la cobertura en tu cuenta.` : "";
   detalleCobertura.hidden = !referencia;
   resumirCobertura(oferta, referencia, perfil.nombre);
   conteos.hidden = !referencia;
   conteosIds.forEach((id, i) => {
-    document.getElementById(id).textContent = referencia ? formatoNumero.format(oferta[camposConteo[i]]) : "";
+    document.getElementById(id).textContent = referencia ? numero(oferta[camposConteo[i]]) : "";
   });
 }
 
@@ -817,14 +821,36 @@ let actualizacionMovil = null;
 let altoAccesoMovil = 0;
 let desplazamientoSoporte = 0;
 
+const gruposSoporte = new Map();
+function controlesCercanos(bordeCabecera) {
+  if (portada?.getBoundingClientRect().bottom >= innerHeight) return controlesPortada;
+  // Agrupar una sola vez al salir de la portada. Los diálogos y la barra fija
+  // pueden estar en pantalla aunque su sección quede lejos.
+  if (!gruposSoporte.size) for (const control of zonasSinSoporte) {
+    const zona = control.closest("main > section, footer, dialog");
+    if (!gruposSoporte.has(zona)) gruposSoporte.set(zona, []);
+    gruposSoporte.get(zona).push(control);
+  }
+  const cercanos = [];
+  for (const [zona, controles] of gruposSoporte) {
+    if (zona?.localName === "dialog") {
+      if (!zona.open) continue;
+    } else if (zona) {
+      const r = zona.getBoundingClientRect();
+      // Margen para los 14 px de la animación de entrada.
+      if (r.top > innerHeight + 16 || r.bottom < bordeCabecera - 16) continue;
+    }
+    cercanos.push(...controles);
+  }
+  return cercanos;
+}
+
 function calcularDesplazamientoSoporte(bordeCabecera, enfocado) {
   if (!soporteWhatsApp) return null;
   const caja = soporteWhatsApp.getBoundingClientRect();
   const arribaInicial = caja.top + desplazamientoSoporte;
   const margen = 8;
-  // Mientras la primera pantalla esté ocupada por la portada, los controles del
-  // contenido inferior no pueden coincidir con el botón de soporte.
-  const controles = portada?.getBoundingClientRect().bottom >= innerHeight ? controlesPortada : zonasSinSoporte;
+  const controles = controlesCercanos(bordeCabecera);
   const zonas = [...controles, enfocado].filter(elemento => elemento && elemento !== soporteWhatsApp)
     // Medir un control lejano obligaría a maquetar su sección antes de mostrarla.
     .filter(elemento => elemento.checkVisibility?.({ contentVisibilityAuto: true }) !== false)
@@ -853,7 +879,7 @@ function actualizarControlesMoviles() {
   });
   const enfocado = document.activeElement;
   const limitesFoco = zonaPermitida && enfocado?.closest("main") ? enfocado.getBoundingClientRect() : null;
-  const tapaFoco = limitesFoco && limitesFoco.top < window.innerHeight
+  const tapaFoco = limitesFoco !== null && limitesFoco.top < window.innerHeight
     && limitesFoco.bottom > window.innerHeight - altoAccesoMovil;
   const ocultar = !zonaPermitida || tapaFoco;
   const reserva = ocultar ? 0 : altoAccesoMovil;
@@ -863,7 +889,7 @@ function actualizarControlesMoviles() {
     raiz.style.setProperty("--alto-cabecera-landing", `${bordeCabecera}px`);
   }
   if (!accesoMovil) return;
-  if (raiz.style.getPropertyValue("--alto-acceso-movil") !== `${reserva}px`) {
+  if ((raiz.style.getPropertyValue("--alto-acceso-movil") || "0px") !== `${reserva}px`) {
     raiz.style.setProperty("--alto-acceso-movil", `${reserva}px`);
   }
   const cambioVisibilidad = accesoMovil.hidden !== ocultar;
@@ -893,7 +919,9 @@ window.addEventListener("scroll", programarControlesMoviles, { passive: true });
 window.addEventListener("resize", programarControlesMoviles, { passive: true });
 if ("ResizeObserver" in window) {
   const medidasMoviles = new ResizeObserver(programarControlesMoviles);
-  [accesoMovil, cabeceraLanding, portada, ...zonasSinBarra].filter(Boolean)
+  // Una explicación abierta o un cambio de especialidad desplazan los controles
+  // aunque el usuario no haga scroll.
+  [accesoMovil, cabeceraLanding, portada, document.getElementById("contenido"), ...zonasSinBarra].filter(Boolean)
     .forEach(elemento => medidasMoviles.observe(elemento));
 } else {
   // ResizeObserver ya notifica la primera medida y los cambios de tipografía.

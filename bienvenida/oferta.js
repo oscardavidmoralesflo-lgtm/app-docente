@@ -2,9 +2,12 @@
 const ZONA = 'America/Bogota';
 const DIA = 86400000;
 const PRECIO = 199900;
-const calendario = new Intl.DateTimeFormat('en-CA', {timeZone: ZONA, year: 'numeric', month: '2-digit', day: '2-digit'});
-const fechaLarga = new Intl.DateTimeFormat('es-CO', {timeZone: ZONA, year: 'numeric', month: 'long', day: 'numeric'});
-const pesos = new Intl.NumberFormat('es-CO', {maximumFractionDigits: 0});
+// Crear los formatos cuando llega la oferta y reutilizarlos al cambiar de día.
+let formatoDia, formatoLargo, formatoCorto, formatoPesos;
+const calendario = () => formatoDia ??= new Intl.DateTimeFormat('en-CA', {timeZone: ZONA, year: 'numeric', month: '2-digit', day: '2-digit'});
+const fechaLarga = () => formatoLargo ??= new Intl.DateTimeFormat('es-CO', {timeZone: ZONA, year: 'numeric', month: 'long', day: 'numeric'});
+const fechaCorta = () => formatoCorto ??= new Intl.DateTimeFormat('es-CO', {timeZone: ZONA, year: 'numeric', month: 'short', day: 'numeric'});
+const pesos = () => formatoPesos ??= new Intl.NumberFormat('es-CO', {maximumFractionDigits: 0});
 
 // ISO completo, con zona explícita y calendario real. Date.parse solo aceptaría algunos días imposibles.
 export function instanteISO(valor) {
@@ -27,7 +30,7 @@ export function normalizarPlan(fila) {
 }
 
 function diaBogota(instante) {
-  const p = Object.fromEntries(calendario.formatToParts(instante).map(x => [x.type, x.value]));
+  const p = Object.fromEntries(calendario().formatToParts(instante).map(x => [x.type, x.value]));
   return Date.UTC(Number(p.year), Number(p.month) - 1, Number(p.day)) / DIA;
 }
 
@@ -46,8 +49,8 @@ export function vigenciaConfirmada(oferta, ahora) {
   // La suscripción deja de estar vigente en fin; un vencimiento a las 00:00
   // no concede acceso durante el día que acaba de empezar.
   const ultimo = fin - 1;
-  return {plan, fin, ultimo, fecha_iso: calendario.format(ultimo), larga: fechaLarga.format(ultimo),
-    corta: new Intl.DateTimeFormat('es-CO', {timeZone: ZONA, year: 'numeric', month: 'short', day: 'numeric'}).format(ultimo)};
+  return {plan, fin, ultimo, fecha_iso: calendario().format(ultimo), larga: fechaLarga().format(ultimo),
+    corta: fechaCorta().format(ultimo)};
 }
 
 export function calcularEquivalencia(oferta, ahora) {
@@ -56,12 +59,12 @@ export function calcularEquivalencia(oferta, ahora) {
   const dias = diaBogota(vigente.ultimo) - diaBogota(milisegundos(ahora)) + 1;
   if (dias < 7) return null;
   return {precio_cop: vigente.plan.precio_cop, dias, semanal_cop: Math.ceil(vigente.plan.precio_cop * 7 / dias),
-    fecha_referencia: fechaLarga.format(milisegundos(ahora)), fecha_fin: vigente.larga};
+    fecha_referencia: fechaLarga().format(milisegundos(ahora)), fecha_fin: vigente.larga};
 }
 
 export function textoEquivalencia(resultado) {
   if (!resultado) return '';
-  return `Unos $${pesos.format(resultado.semanal_cop)} COP por semana si empiezas hoy y estudias hasta el ${resultado.fecha_fin}. Equivalencia del pago único.`;
+  return `Unos $${pesos().format(resultado.semanal_cop)} COP por semana si empiezas hoy y estudias hasta el ${resultado.fecha_fin}. Equivalencia del pago único.`;
 }
 
 // La integración pasa oferta.json una vez. Despertar y cambiar de día solo vuelven a calcular.

@@ -32,6 +32,14 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
+/* Solo la raíz usa la reserva de la barra. Evita recalcular los estilos
+   de cada descendiente cuando cambia el espacio de desplazamiento. */
+@property --alto-acceso-movil {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
 html {
   scroll-padding-top: calc(var(--alto-cabecera-landing, 84px) + 12px);
   scroll-padding-bottom: calc(var(--alto-acceso-movil, 0px) + 12px);
@@ -1769,9 +1777,23 @@ details a { color: var(--lapis); font-weight: 700; }
   .portada h1 { font-size: clamp(2rem, 9vw, 3.35rem); }
 }
 
-/* En móvil, reservar la altura de las secciones lejanas hasta que se aproximen.
-   El navegador recuerda su medida real. Los enlaces directos y el foco tienen prioridad. */
 @media screen and (max-width: 700px) {
+  /* En la portada móvil se puede leer y pulsar sin esperar tres fuentes.
+     Las guías, la impresión y la aplicación conservan sus tipografías. */
+  html[data-catalogo] {
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: Arial, system-ui, sans-serif;
+  }
+  html[data-catalogo] .cabecera .acceso { flex-shrink: 1; }
+  html[data-catalogo] .portada-ruta-enlace { display: inline-block; }
+  html[data-catalogo] .portada-acciones :is(.boton, .enlace-claro) {
+    flex-grow: 1;
+    justify-content: center;
+    font-weight: 700;
+    text-align: center;
+  }
+  /* Reservar la altura de las secciones lejanas hasta que se aproximen.
+     El navegador recuerda su medida real. Los enlaces directos y el foco tienen prioridad. */
   #metodo { --alto-previsto: 66rem; }
   #experiencia { --alto-previsto: 104rem; }
   #equipo { --alto-previsto: 65rem; }
@@ -1785,6 +1807,10 @@ details a { color: var(--lapis); font-weight: 700; }
   html:has(main :target) :is(#metodo, #experiencia, #equipo, #preguntas, .comparacion) {
     content-visibility: visible;
   }
+}
+
+@media screen and (max-width: 365px) {
+  html[data-catalogo] .cabecera .acceso .planes-movil { padding-inline: 8px; }
 }
 
 @media print {
