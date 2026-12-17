@@ -187,11 +187,7 @@ export function iniciarMedicion(ventana) {
     void import("./meta-pixel.js").then(modulo => {
       if (!activo || modulo.preferenciaMeta() === "bloqueada") return;
       meta = modulo;
-      const actualizar = () => {
-        if (activo && meta.iniciarMetaPixel() && pagina.p_pagina !== "inicio") mostrarContenido();
-      };
-      montarPreferenciaMeta(doc, aviso, modulo, actualizar);
-      actualizar();
+      if (meta.iniciarMetaPixel() && pagina.p_pagina !== "inicio") mostrarContenido();
     }).catch(() => {});
   }
   const visible = () => doc.visibilityState === "visible" && !doc.prerendering;
@@ -281,7 +277,7 @@ export function iniciarMedicion(ventana) {
   function clic(e) {
     if (!e.isTrusted || !permitido() || (e.type === "auxclick" && e.button !== 1)) return;
     const el = e.target?.closest?.('a[href],button,summary,input[type="button"],input[type="submit"]');
-    if (!el || el.disabled || el.closest(".pie-medicion,.aviso-meta") || (e.type === "auxclick" && !el.matches("a[href]"))) return;
+    if (!el || el.disabled || el.closest(".pie-medicion") || (e.type === "auxclick" && !el.matches("a[href]"))) return;
     const accion = accionDe(el);
     const zona = zonaDe(el);
     let area = pagina.p_perfil;
@@ -315,57 +311,4 @@ export function iniciarMedicion(ventana) {
     enviar("perfil", zonaDe(e.target), "cambiar", area);
     mostrarContenido();
   });
-}
-
-function montarPreferenciaMeta(doc, pie, meta, actualizar) {
-  const panel = doc.createElement("aside");
-  panel.className = "aviso-meta";
-  panel.setAttribute("aria-label", "Medición opcional de anuncios");
-  const grupo = doc.createElement("div");
-  grupo.className = "marco";
-  const explicacion = doc.createElement("p");
-  explicacion.textContent = "¿Nos permites usar cookies de Meta para medir anuncios? Compartiremos con Meta visitas, clics, registros e importes de compra. Puedes cambiar tu elección al pie de la página.";
-  const aceptar = doc.createElement("button");
-  const rechazar = doc.createElement("button");
-  aceptar.type = rechazar.type = "button";
-  aceptar.textContent = "Permitir";
-  rechazar.textContent = "Rechazar";
-  grupo.append(explicacion, aceptar, rechazar);
-  panel.append(grupo);
-  const editar = doc.createElement("button");
-  editar.type = "button";
-  editar.className = "ajustes-meta";
-  pie.append(editar);
-  const reflejar = () => {
-    const estado = meta.preferenciaMeta();
-    editar.hidden = estado === "bloqueada";
-    editar.textContent = estado === "si" ? "Desactivar la medición de anuncios de Meta" : "Configurar la medición de anuncios de Meta";
-    panel.hidden = estado !== "pendiente";
-  };
-  const elegir = permiso => {
-    if (!meta.guardarPreferenciaMeta(permiso)) {
-      explicacion.textContent = "No pudimos guardar la preferencia. La medición de anuncios sigue desactivada.";
-      return;
-    }
-    reflejar();
-    if (permiso) actualizar();
-  };
-  aceptar.onclick = () => elegir(true);
-  rechazar.onclick = () => elegir(false);
-  editar.onclick = () => {
-    if (meta.preferenciaMeta() === "si") elegir(false);
-    else {
-      pie.after(panel);
-      panel.hidden = false;
-      aceptar.focus();
-    }
-  };
-  pie.addEventListener("change", reflejar);
-  window.addEventListener("storage", e => {
-    if (e.key === null || e.key === OMITIR || e.key === "stoa:meta-anuncios-v1") reflejar();
-  });
-  reflejar();
-  const portada = doc.querySelector("main .portada");
-  if (portada) portada.after(panel);
-  else pie.before(panel);
 }

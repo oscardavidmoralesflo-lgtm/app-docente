@@ -1,7 +1,6 @@
 // Único adaptador de Meta para la portada y la app. No importa nada de sesión o de estudio.
 export const META_PIXEL_ID = "1730888511991197";
 const ORIGEN = "https://magisteriostoa.lat";
-const PREFERENCIA = "stoa:meta-anuncios-v1";
 const OMITIR = "stoa:excluir-medicion";
 const LIBRERIA = "https://connect.facebook.net/en_US/fbevents.js";
 const ENTRADA = "stoa:meta-entrada-v1";
@@ -15,7 +14,7 @@ let vista = false;
 let activo = false;
 let fallo = false;
 
-// La autorización publicitaria es opcional e independiente del contador agregado de Stoa.
+// Activo por defecto en producción; respeta exclusión del pie (stoa:excluir-medicion) y señales DNT/GPC.
 export function preferenciaMeta() {
   try {
     const n = window.navigator;
@@ -23,22 +22,31 @@ export function preferenciaMeta() {
         || new URLSearchParams(location.search).has("demo") || n.globalPrivacyControl
         || [n.doNotTrack, window.doNotTrack, n.msDoNotTrack].some(v => ["1", 1, "yes"].includes(v))
         || localStorage.getItem(OMITIR) === "1") return "bloqueada";
-    const valor = localStorage.getItem(PREFERENCIA);
-    return valor === "si" || valor === "no" ? valor : "pendiente";
+    return "si";
   } catch { return "bloqueada"; }
 }
 
 // El SDK incluye la URL y el referente. No arrancarlo sobre retornos de pago,
-// recuperación de cuenta ni enlaces con datos distintos de una campaña pública.
+// recuperación de cuenta ni enlaces propios con datos distintos de una campaña pública.
 function urlPublica(ref) {
   const url = new URL(ref);
   if (url.username || url.password || /[^a-z0-9_./-]/i.test(url.pathname)
     || !/^#[\w/-]{1,80}$|^$/.test(url.hash)) return false;
   for (const [k, v] of url.searchParams) {
-    if (!/^(utm_(source|medium|campaign|content|term|id)|fbclid|gclid|ttclid|msclkid|gbraid|wbraid|especialidad)$/.test(k)
-      || !/^[a-z0-9_. +/:-]{1,250}$/i.test(v)) return false;
+    if (!/^(utm_(source|medium|campaign|content|term|id|adset|ad)|fbclid|fb_action_ids|fb_action_types|fb_source|fb_ref|mibextid|rdid|share_url|sfnsn|ref|gclid|gad_source|ttclid|msclkid|gbraid|wbraid|especialidad)$/.test(k)
+      || !/^[a-z0-9_. +/:=~,-]{1,800}$/i.test(v)) return false;
   }
   return true;
+}
+
+// Los referentes externos de anuncios (l.facebook.com, l.instagram.com, Google)
+// traen sus propios parámetros (u, h, e, ref) y no contienen datos privados de Stoa.
+function referentePublico(ref) {
+  if (!ref) return true;
+  const url = new URL(ref);
+  if (url.username || url.password) return false;
+  if (url.origin === ORIGEN) return urlPublica(ref);
+  return url.protocol === "https:" || url.protocol === "http:";
 }
 
 function sincronizar() {
@@ -47,15 +55,6 @@ function sincronizar() {
     return;
   }
   iniciarMetaPixel();
-}
-
-export function guardarPreferenciaMeta(permitir) {
-  try {
-    if (permitir && preferenciaMeta() === "bloqueada") return false;
-    localStorage.setItem(PREFERENCIA, permitir ? "si" : "no");
-    sincronizar();
-    return true;
-  } catch { return false; }
 }
 
 // Al abandonar la página el navegador puede cancelar la imagen del SDK.
@@ -118,7 +117,7 @@ export function iniciarMetaPixel() {
     if (!instalado && location.origin === ORIGEN) {
       instalado = true;
       window.addEventListener("storage", e => {
-        if (e.key === null || e.key === OMITIR || e.key === PREFERENCIA) sincronizar();
+        if (e.key === null || e.key === OMITIR) sincronizar();
       });
       window.addEventListener("pageshow", sincronizar);
       document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
@@ -126,7 +125,7 @@ export function iniciarMetaPixel() {
     if (preferenciaMeta() !== "si") { detenerMetaPixel(); return false; }
     if (fallo || document.hidden || document.prerendering
         || (!location.pathname.startsWith("/bienvenida") && !/^(#(crear|premium|inicio))?$/.test(location.hash))
-        || !urlPublica(location.href) || (document.referrer && !urlPublica(document.referrer))) return false;
+        || !urlPublica(location.href) || !referentePublico(document.referrer)) return false;
     const fbq = cola();
     if (!iniciado) {
       fbq("set", "autoConfig", false, META_PIXEL_ID);

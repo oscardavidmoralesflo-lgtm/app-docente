@@ -1521,13 +1521,6 @@ details a { color: var(--lapis); font-weight: 700; }
 .pie-medicion { margin-top: 16px; padding-inline-end: 70px; }
 .pie-medicion label { display: flex; align-items: center; gap: 9px; min-height: 44px; width: fit-content; cursor: pointer; }
 .pie-medicion input { flex: none; width: 18px; height: 18px; margin: 0; accent-color: var(--oro); }
-.aviso-meta { color: var(--lapis); background: var(--lino); border-block: 1px solid var(--linea); }
-.aviso-meta .marco { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-block: 18px; }
-.aviso-meta p { flex: 1 1 30rem; margin: 0; font: 500 1rem/1.5 var(--sans); color: var(--lapis); }
-.aviso-meta button, .ajustes-meta { min-height: 44px; font: inherit; cursor: pointer; }
-.aviso-meta button { flex: 1 0 7rem; max-width: 11rem; border: 1px solid var(--lapis); border-radius: var(--radio-sm); padding: 9px 14px; background: var(--papel); color: var(--lapis); }
-.aviso-meta button:hover, .aviso-meta button:focus-visible { background: var(--lapis); color: var(--papel); }
-.ajustes-meta { background: transparent; border: 0; color: var(--oro); padding: 0; text-align: left; text-decoration: underline; }
 
 /* Botón flotante de soporte WhatsApp */
 .soporte-whatsapp {
