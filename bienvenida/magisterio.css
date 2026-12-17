@@ -1043,6 +1043,79 @@ legend { font-size: .97rem; font-weight: 800; padding: 0; margin-bottom: 14px; c
 #instalacion-dialog li + li { margin-top: 10px; }
 #instalacion-dialog > .boton { width: 100%; }
 
+/* Botón y modal del tutorial rápido de registro (carga bajo demanda: 0 KB iniciales) */
+.boton-tutorial-portada {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 9px 15px 9px 10px;
+  min-height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(228, 194, 130, 0.48);
+  background: rgba(16, 29, 52, 0.56);
+  color: rgba(248, 245, 237, 0.94);
+  font-size: .88rem;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .2s var(--curva), background-color .2s var(--curva), transform .2s var(--curva);
+}
+.boton-tutorial-portada strong { color: var(--oro); font-weight: 700; }
+.boton-tutorial-portada:hover {
+  border-color: var(--oro);
+  background: rgba(16, 29, 52, 0.82);
+  transform: translateY(-1px);
+}
+.boton-tutorial-icono {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: var(--oro);
+  color: var(--noche);
+  flex-shrink: 0;
+}
+#tutorial-registro-dialog {
+  width: min(26rem, calc(100% - 28px));
+  max-block-size: calc(100dvh - 28px);
+  overflow: auto;
+  padding: clamp(16px, 3.5vw, 24px);
+  border: 1px solid rgba(23, 40, 70, 0.14);
+  border-radius: var(--radio-lg);
+  background: var(--papel);
+  color: var(--tinta);
+  box-shadow: 0 32px 84px -16px rgba(4, 11, 29, 0.72);
+}
+#tutorial-registro-dialog::backdrop {
+  background: rgba(10, 20, 34, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+#tutorial-registro-dialog h2 { font-size: clamp(1.2rem, 2.2vw, 1.45rem); }
+.tutorial-bajada { margin-top: 10px; font-size: .88rem; }
+.tutorial-marco-video {
+  margin-block: 12px 14px;
+  display: flex;
+  justify-content: center;
+  border-radius: var(--radio-md);
+  overflow: hidden;
+  background: #0c1c36;
+  border: 1px solid rgba(23, 40, 70, 0.16);
+}
+#tutorial-registro-video {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: min(62dvh, 520px);
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: #0c1c36;
+}
+.tutorial-cta { width: 100%; justify-content: center; }
+
 /* Explorador de 12 perfiles (#perfiles) */
 .perfiles-malla {
   display: grid;

@@ -592,6 +592,29 @@ function prepararInstalacion() {
 
 prepararInstalacion();
 
+function prepararTutorialRegistro() {
+  const boton = document.getElementById("tutorial-registro-abrir");
+  const dialogo = document.getElementById("tutorial-registro-dialog");
+  const video = document.getElementById("tutorial-registro-video");
+  if (!boton || !video || typeof dialogo?.showModal !== "function") return;
+  boton.addEventListener("click", () => {
+    if (!video.getAttribute("src") && video.dataset.src) {
+      video.setAttribute("src", video.dataset.src);
+    }
+    if (!dialogo.open) dialogo.showModal();
+    void video.play().catch(() => {});
+  });
+  dialogo.addEventListener("click", evento => {
+    if (evento.target === dialogo) dialogo.close();
+  });
+  dialogo.addEventListener("close", () => {
+    video.pause();
+    if (!dialogo.open) boton.focus({ preventScroll: true });
+  });
+}
+
+prepararTutorialRegistro();
+
 function prepararSelectorDeRutas() {
   const selectorRutas = document.querySelector(".selector-rutas");
   const select = document.getElementById("selector-ruta-materia");
